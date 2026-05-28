@@ -21,10 +21,18 @@ class TodoListView(LoginRequiredMixin, ListView):
     model = Todo
     template_name = "todo/todo_list.html"
     context_object_name = "todos"
-
+    paginate_by = 8
     def get_queryset(self):
-        return Todo.objects.filter(user=self.request.user).order_by("-created_at")
+        qs = Todo.objects.filter(user=self.request.user)
 
+        status = self.request.GET.get("status")
+
+        if status == "completed":
+            qs = qs.filter(completed=True)
+        elif status == "not_completed":
+            qs = qs.filter(completed=False)
+
+        return qs.order_by("-created_at")
     def post(self, request, *args, **kwargs):
         title = request.POST.get("title")
         description = request.POST.get("description")
@@ -38,11 +46,19 @@ class TodoListView(LoginRequiredMixin, ListView):
 
         return redirect("todo:todo_list")
 
+
+
+
+
 class TodoDetailView(LoginRequiredMixin,DetailView):
     model = Todo
     template_name = 'todo/todo_detail.html'
     context_object_name = 'todo'
     
+   
+   
+   
+   
     
 class TodoUpdateView(LoginRequiredMixin, UpdateView ):
 
