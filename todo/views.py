@@ -1,18 +1,71 @@
 from django.shortcuts import render
-from django.views.generic import ListView, DetailView
+from django.views.generic import CreateView, ListView, DetailView, UpdateView
 from django.contrib.auth.mixins import LoginRequiredMixin
 from todo.models import Todo
-
+from django.urls import reverse_lazy
+from django.shortcuts import redirect   
 # Create your views here.
 
-class TodoListView(LoginRequiredMixin,ListView):
+# class TodoListView(LoginRequiredMixin,ListView):
+#     model = Todo
+#     template_name = 'todo/todo_list.html'
+#     context_object_name = 'todos'
+#     ordering = ['created_at']
+    
+    # def get_queryset(self):
+    #     return Todo.objects.filter(user=self.request.user).order_by("-created_at")
+
+
+class TodoListView(LoginRequiredMixin, ListView):
+
     model = Todo
-    template_name = 'todo/todo_list.html'
-    context_object_name = 'todos'
-    queryset = Todo.objects.all()
-    ordering = ['created_at']
+    template_name = "todo/todo_list.html"
+    context_object_name = "todos"
+
+    def get_queryset(self):
+        return Todo.objects.filter(user=self.request.user).order_by("-created_at")
+
+    def post(self, request, *args, **kwargs):
+        title = request.POST.get("title")
+        description = request.POST.get("description")
+
+        if title:
+            Todo.objects.create(
+                user=request.user,
+                title=title,
+                description=description
+            )
+
+        return redirect("todo:todo_list")
 
 class TodoDetailView(LoginRequiredMixin,DetailView):
     model = Todo
     template_name = 'todo/todo_detail.html'
     context_object_name = 'todo'
+    
+    
+class TodoUpdateView(LoginRequiredMixin, UpdateView ):
+
+    model = Todo
+    fields = ["title", "description", "completed"]
+
+    template_name = "todo/todo_edit.html"
+
+    success_url = reverse_lazy("todo:todo_list")
+    
+    def get_queryset(self):
+            return Todo.objects.filter(user=self.request.user)
+    
+# class TodoCreateView(LoginRequiredMixin, CreateView):
+
+#     model = Todo
+
+#     fields = ["title", "description", "is_done"]
+
+#     template_name = "todo/todo_list.html"
+
+#     success_url = reverse_lazy("todo_list")
+    
+#     def form_valid(self, form):
+#         form.instance.user = self.request.user
+#         return super().form_valid(form) 

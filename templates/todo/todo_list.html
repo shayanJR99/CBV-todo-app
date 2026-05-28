@@ -1,28 +1,34 @@
-<!-- templates/todo/todo_list.html -->
-
 <center>
+<h1>My Todos</h1>
 
-    {% if user.is_authenticated %}
+<!-- FORM -->
+<form method="post">
+    {% csrf_token %}
 
-        <form action="{% url 'accounts:logout' %}" method="post">
-            {% csrf_token %}
+    <input type="text" name="title" placeholder="title" required>
 
-            <button type="submit">Logout</button>
-        </form>
+    <input type="text" name="description" placeholder="description">
 
-        {% else %}
+    <button type="submit">Add Todo</button>
+</form>
 
-        <a href="{% url 'accounts:login' %}"> Login </a>
+<hr>
 
-        {% endif %}
+<!-- LIST -->
+{% for todo in todos %}
+    <div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
 
+        <h3>{{ todo.title }}</h3>
+        <p>{{ todo.description }}</p>
+
+        <small>{{ todo.created_at }}</small>
+
+        <br><br>
+
+        <a href="{% url 'todo:todo_edit' todo.id %}">
+            <button>Edit</button>
+        </a>
+
+    </div>
+{% endfor %}
 </center>
-
-{% block content %}
-    <h1>Todo List</h1>
-    <ul>
-        {% for todo in todos %}
-            <li>{{ todo.title }}</li>
-        {% endfor %}
-    </ul>
-{% endblock %}
