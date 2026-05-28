@@ -25,10 +25,19 @@
 
         <br><br>
 
+        <!-- Edit -->
         <a href="{% url 'todo:todo_edit' todo.id %}">
-            <button>Edit</button>
+            ✏️ Edit
         </a>
+        <span style="padding:10px" ></span>
+        <!-- Delete -->
+        <form method="post" action="{% url 'todo:todo_delete' todo.id %}" style="display:inline;">
+            {% csrf_token %}
+            <button type="submit" style="color:red;">
+                🗑 Delete
+            </button>
+        </form>
 
     </div>
-{% endfor %}
+{% endfor %}    
 </center>
