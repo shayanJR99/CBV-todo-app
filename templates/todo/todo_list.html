@@ -16,12 +16,17 @@
 
 <!-- LIST -->
 {% for todo in todos %}
-    <div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
+<div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
 
+    {% if todo.completed %}
+        <del>
+            <h3>{{ todo.title }}</h3>
+            <p>{{ todo.description }}</p>
+        </del>
+    {% else %}
         <h3>{{ todo.title }}</h3>
         <p>{{ todo.description }}</p>
-
-        <small>{{ todo.created_at }}</small>
+    {% endif %}
 
         <br><br>
 
@@ -37,7 +42,17 @@
                 🗑 Delete
             </button>
         </form>
+        <span style="padding:10px" ></span>
 
+        <form method="post" action="{% url 'todo:todo_toggle' todo.id %}" style="display:inline;">
+            {% csrf_token %}
+        
+            {% if todo.completed %}
+                <button type="submit">↩ Undo</button>
+            {% else %}
+                <button type="submit">✔ Done</button>
+            {% endif %}
+        </form>
     </div>
 {% endfor %}    
 </center>

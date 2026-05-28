@@ -64,3 +64,14 @@ class TodoDeleteView(LoginRequiredMixin, View):
         todo = get_object_or_404(Todo, pk=pk, user=request.user)
         todo.delete()
         return redirect("todo:todo_list")
+    
+    
+class TodoToggleDoneView(LoginRequiredMixin, View):
+
+    def post(self, request, pk):
+        todo = get_object_or_404(Todo, pk=pk, user=request.user)
+
+        todo.completed = not todo.completed
+        todo.save()
+
+        return redirect("todo:todo_list")
