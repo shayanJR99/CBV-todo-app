@@ -1,0 +1,28 @@
+<!-- templates/todo/todo_list.html -->
+
+<center>
+
+    {% if user.is_authenticated %}
+
+        <form action="{% url 'accounts:logout' %}" method="post">
+            {% csrf_token %}
+
+            <button type="submit">Logout</button>
+        </form>
+
+        {% else %}
+
+        <a href="{% url 'accounts:login' %}"> Login </a>
+
+        {% endif %}
+
+</center>
+
+{% block content %}
+    <h1>Todo List</h1>
+    <ul>
+        {% for todo in todos %}
+            <li>{{ todo.title }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

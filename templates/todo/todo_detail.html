@@ -1,0 +1,29 @@
+<!-- templates/todo/todo_detail.html -->
+
+<center>
+
+    {% if user.is_authenticated %}
+
+        <a href="{% url 'blog:myposts' %}"> My Posts </a>
+
+        <form action="{% url 'accounts:logout' %}" method="post">
+            {% csrf_token %}
+
+            <button type="submit">Logout</button>
+        </form>
+
+        {% else %}
+
+        <a href="{% url 'accounts:login' %}"> Login </a>
+
+        {% endif %}
+
+</center>
+{% block content %}
+    <h1>Todo Detail</h1>
+    <p>{{ todo.title }}</p>
+    <p>{{ todo.description }}</p>
+    <p>{{ todo.completed }}</p>
+    <p>{{ todo.created_at }}</p>
+    <p>{{ todo.updated_at }}</p>
+{% endblock %}
