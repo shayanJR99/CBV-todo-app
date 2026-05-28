@@ -3,24 +3,352 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Todo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #080710;
+            --surface: rgba(255, 255, 255, 0.06);
+            --border: rgba(255, 255, 255, 0.12);
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --blue: #3b82f6;
+            --radius: 16px;
+            --shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "DM Sans", system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.5;
+        }
+
+        .bg-orbs {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.45;
+        }
+
+        .orb-blue {
+            width: 420px;
+            height: 420px;
+            background: linear-gradient(#0d47a1, #42a5f5);
+            top: -120px;
+            left: -100px;
+        }
+
+        .orb-orange {
+            width: 360px;
+            height: 360px;
+            background: linear-gradient(#e65100, #ffa726);
+            bottom: -100px;
+            right: -80px;
+        }
+
+        .page {
+            position: relative;
+            z-index: 1;
+            max-width: 520px;
+            margin: 0 auto;
+            padding: 28px 20px 48px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 14px 20px;
+            margin-bottom: 28px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            border-radius: 12px;
+            font-size: 20px;
+        }
+
+        .brand-text h1 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-text p {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user-chip {
+            display: none;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .user-chip span {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .logout-btn,
+        .login-btn {
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            background: rgba(239, 68, 68, 0.15);
+            color: #fca5a5;
+            padding: 9px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            font-family: inherit;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .logout-btn:hover,
+        .login-btn:hover {
+            background: rgba(239, 68, 68, 0.28);
+            transform: translateY(-1px);
+        }
+
+        .login-btn {
+            border-color: rgba(59, 130, 246, 0.35);
+            background: rgba(59, 130, 246, 0.15);
+            color: #93c5fd;
+        }
+
+        .login-btn:hover {
+            background: rgba(59, 130, 246, 0.28);
+        }
+
+        .container {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px;
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow);
+        }
+
+        .container > h2 {
+            text-align: center;
+            margin-bottom: 28px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        form p {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        form label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: capitalize;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text);
+            outline: none;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+            border-color: rgba(59, 130, 246, 0.5);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        select {
+            cursor: pointer;
+        }
+
+        select option {
+            background: #1e293b;
+        }
+
+        button[type="submit"] {
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--blue), #6366f1);
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s, box-shadow 0.2s;
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.35);
+            margin-top: 4px;
+        }
+
+        button[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(59, 130, 246, 0.45);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 24px;
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--text);
+        }
+
+        .helptext {
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+
+        ul.errorlist {
+            list-style: none;
+            color: #fca5a5;
+            font-size: 0.85rem;
+        }
+
+        ul.errorlist li {
+            padding: 4px 0;
+        }
+
+        @media (min-width: 540px) {
+            .user-chip {
+                display: flex;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
-    <h1>Edit Todo</h1>
+<div class="bg-orbs">
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-orange"></div>
+</div>
 
-    <form method="post">
-        {% csrf_token %}
+<div class="page">
 
-        {{ form.as_p }}
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">✏</div>
+            <div class="brand-text">
+                <h1>Edit Todo</h1>
+                <p>Update your task details</p>
+            </div>
+        </div>
 
-        <button type="submit">Update</button>
-    </form>
+        <div class="header-actions">
+            {% if user.is_authenticated %}
+                <div class="user-chip">
+                    Signed in as <span>{{ user.username }}</span>
+                </div>
+                <form action="{% url 'accounts:logout' %}" method="post">
+                    {% csrf_token %}
+                    <button class="logout-btn" type="submit">Logout</button>
+                </form>
+            {% else %}
+                <a class="login-btn" href="{% url 'accounts:login' %}">Login</a>
+            {% endif %}
+        </div>
+    </header>
 
-    <br>
+    <div class="container">
 
-    <a href="{% url 'todo:todo_list' %}">← Back to list</a>
+        <h2>Task details</h2>
+
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Save changes</button>
+        </form>
+
+        <a class="back-link" href="{% url 'todo:todo_list' %}">← Back to list</a>
+
+    </div>
+
+</div>
 
 </body>
 

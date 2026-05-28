@@ -1,58 +1,580 @@
-<center>
-<h1>My Todos</h1>
+{% load static %}
 
-<!-- FORM -->
-<form method="post">
-    {% csrf_token %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 
-    <input type="text" name="title" placeholder="title" required>
+    <style>
+        :root {
+            --bg: #080710;
+            --surface: rgba(255, 255, 255, 0.06);
+            --surface-hover: rgba(255, 255, 255, 0.1);
+            --border: rgba(255, 255, 255, 0.12);
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --blue: #3b82f6;
+            --blue-soft: rgba(59, 130, 246, 0.18);
+            --green: #10b981;
+            --amber: #f59e0b;
+            --red: #ef4444;
+            --indigo: #6366f1;
+            --radius: 16px;
+            --shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+        }
 
-    <input type="text" name="description" placeholder="description">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    <button type="submit">Add Todo</button>
-</form>
+        body {
+            font-family: "DM Sans", system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.5;
+        }
 
-<hr>
+        .bg-orbs {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
 
-<!-- LIST -->
-{% for todo in todos %}
-<div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.45;
+        }
 
-    {% if todo.completed %}
-        <del>
-            <h3>{{ todo.title }}</h3>
-            <p>{{ todo.description }}</p>
-        </del>
-    {% else %}
-        <h3>{{ todo.title }}</h3>
-        <p>{{ todo.description }}</p>
+        .orb-blue {
+            width: 420px;
+            height: 420px;
+            background: linear-gradient(#0d47a1, #42a5f5);
+            top: -120px;
+            left: -100px;
+        }
+
+        .orb-orange {
+            width: 360px;
+            height: 360px;
+            background: linear-gradient(#e65100, #ffa726);
+            bottom: -100px;
+            right: -80px;
+        }
+
+        .orb-purple {
+            width: 280px;
+            height: 280px;
+            background: linear-gradient(#4c1d95, #7c3aed);
+            top: 40%;
+            right: 20%;
+            opacity: 0.25;
+        }
+
+        .page {
+            position: relative;
+            z-index: 1;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px 20px 48px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 14px 20px;
+            margin-bottom: 32px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--blue), #6366f1);
+            border-radius: 12px;
+            font-size: 20px;
+        }
+
+        .brand-text h1 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-text p {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user-chip {
+            display: none;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .user-chip span {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .logout-btn,
+        .login-btn {
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            background: rgba(239, 68, 68, 0.15);
+            color: #fca5a5;
+            padding: 9px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            font-family: inherit;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .logout-btn:hover,
+        .login-btn:hover {
+            background: rgba(239, 68, 68, 0.28);
+            transform: translateY(-1px);
+        }
+
+        .login-btn {
+            border-color: rgba(59, 130, 246, 0.35);
+            background: rgba(59, 130, 246, 0.15);
+            color: #93c5fd;
+        }
+
+        .login-btn:hover {
+            background: rgba(59, 130, 246, 0.28);
+        }
+
+        /* Add form */
+        .add-panel {
+            padding: 24px;
+            margin-bottom: 24px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow);
+        }
+
+        .add-panel h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .todo-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .todo-form-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .todo-form input {
+            flex: 1;
+            min-width: 180px;
+            padding: 14px 16px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .todo-form input::placeholder {
+            color: #64748b;
+        }
+
+        .todo-form input:focus {
+            border-color: rgba(59, 130, 246, 0.5);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .todo-form button {
+            padding: 14px 24px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--blue), #6366f1);
+            color: white;
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s, box-shadow 0.2s;
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.35);
+        }
+
+        .todo-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(59, 130, 246, 0.45);
+        }
+
+        /* Filters */
+        .filters {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .filters a {
+            text-decoration: none;
+            color: var(--muted);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 9px 18px;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .filters a:hover {
+            color: var(--text);
+            background: var(--surface-hover);
+        }
+
+        .filters a.active {
+            color: white;
+            background: var(--blue-soft);
+            border-color: rgba(59, 130, 246, 0.45);
+        }
+
+        /* Todo cards */
+        .todo-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 22px 24px;
+            margin-bottom: 16px;
+            backdrop-filter: blur(12px);
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .todo-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.18);
+            box-shadow: var(--shadow);
+        }
+
+        .todo-card-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .todo-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .todo-card h3 a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .todo-card h3 a:hover {
+            color: #93c5fd;
+        }
+
+        .badge {
+            flex-shrink: 0;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .badge-done {
+            background: rgba(16, 185, 129, 0.2);
+            color: #6ee7b7;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+
+        .badge-pending {
+            background: rgba(245, 158, 11, 0.2);
+            color: #fcd34d;
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+
+        .todo-card p {
+            color: var(--muted);
+            margin-bottom: 18px;
+            line-height: 1.65;
+            font-size: 0.95rem;
+        }
+
+        .completed {
+            opacity: 0.65;
+        }
+
+        .completed h3,
+        .completed p {
+            text-decoration: line-through;
+        }
+
+        .actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .actions a,
+        .actions button {
+            border: none;
+            padding: 9px 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            font-size: 0.82rem;
+            font-weight: 600;
+            font-family: inherit;
+            transition: transform 0.15s, opacity 0.2s;
+        }
+
+        .actions a:hover,
+        .actions button:hover {
+            transform: translateY(-1px);
+            opacity: 0.9;
+        }
+
+        .edit-btn { background: rgba(245, 158, 11, 0.85); }
+        .delete-btn { background: rgba(239, 68, 68, 0.85); }
+        .done-btn { background: rgba(16, 185, 129, 0.85); }
+        .undo-btn { background: rgba(99, 102, 241, 0.85); }
+
+        .empty {
+            text-align: center;
+            padding: 56px 24px;
+            color: var(--muted);
+            background: var(--surface);
+            border: 1px dashed var(--border);
+            border-radius: var(--radius);
+        }
+
+        .empty-icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            opacity: 0.6;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .pagination a {
+            text-decoration: none;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .pagination a:hover {
+            background: var(--surface-hover);
+        }
+
+        .pagination span {
+            color: var(--muted);
+            font-size: 0.875rem;
+        }
+
+        @media (min-width: 540px) {
+            .user-chip {
+                display: flex;
+            }
+
+            .todo-form {
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: stretch;
+            }
+
+            .todo-form-row {
+                flex: 1;
+            }
+
+            .todo-form button {
+                align-self: stretch;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="bg-orbs">
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-orange"></div>
+    <div class="orb orb-purple"></div>
+</div>
+
+<div class="page">
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">✓</div>
+            <div class="brand-text">
+                <h1>My Todos</h1>
+                <p>Stay organized, get things done</p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            {% if user.is_authenticated %}
+                <div class="user-chip">
+                    Signed in as <span>{{ user.username }}</span>
+                </div>
+                <form action="{% url 'accounts:logout' %}" method="post">
+                    {% csrf_token %}
+                    <button class="logout-btn" type="submit">Logout</button>
+                </form>
+            {% else %}
+                <a class="login-btn" href="{% url 'accounts:login' %}">Login</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <section class="add-panel">
+        <h2>New task</h2>
+        <form method="post" class="todo-form">
+            {% csrf_token %}
+            <div class="todo-form-row">
+                <input type="text" name="title" placeholder="What needs to be done?" required>
+                <input type="text" name="description" placeholder="Add a description (optional)">
+            </div>
+            <button type="submit">+ Add Todo</button>
+        </form>
+    </section>
+
+    <div class="filters">
+        <a href="?status=all" class="{% if request.GET.status != 'completed' and request.GET.status != 'not_completed' %}active{% endif %}">All</a>
+        <a href="?status=completed" class="{% if request.GET.status == 'completed' %}active{% endif %}">Completed</a>
+        <a href="?status=not_completed" class="{% if request.GET.status == 'not_completed' %}active{% endif %}">Pending</a>
+    </div>
+
+    {% for todo in todos %}
+        <article class="todo-card {% if todo.completed %}completed{% endif %}">
+            <div class="todo-card-header">
+                <h3>
+                    <a href="{% url 'todo:todo_detail' todo.id %}">{{ todo.title }}</a>
+                </h3>
+                {% if todo.completed %}
+                    <span class="badge badge-done">Done</span>
+                {% else %}
+                    <span class="badge badge-pending">Pending</span>
+                {% endif %}
+            </div>
+
+            {% if todo.description %}
+                <p>{{ todo.description }}</p>
+            {% endif %}
+
+            <div class="actions">
+                <a class="edit-btn" href="{% url 'todo:todo_edit' todo.id %}">Edit</a>
+
+                <form method="post" action="{% url 'todo:todo_delete' todo.id %}">
+                    {% csrf_token %}
+                    <button class="delete-btn" type="submit">Delete</button>
+                </form>
+
+                <form method="post" action="{% url 'todo:todo_toggle' todo.id %}">
+                    {% csrf_token %}
+                    {% if todo.completed %}
+                        <button class="undo-btn" type="submit">Undo</button>
+                    {% else %}
+                        <button class="done-btn" type="submit">Mark done</button>
+                    {% endif %}
+                </form>
+            </div>
+        </article>
+    {% empty %}
+        <div class="empty">
+            <div class="empty-icon">📝</div>
+            <p>No todos yet. Add your first task above!</p>
+        </div>
+    {% endfor %}
+
+    {% if page_obj.paginator.num_pages > 1 %}
+        <nav class="pagination">
+            {% if page_obj.has_previous %}
+                <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.status %}&status={{ request.GET.status }}{% endif %}">← Prev</a>
+            {% endif %}
+            <span>Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+            {% if page_obj.has_next %}
+                <a href="?page={{ page_obj.next_page_number }}{% if request.GET.status %}&status={{ request.GET.status }}{% endif %}">Next →</a>
+            {% endif %}
+        </nav>
     {% endif %}
 
-        <br><br>
+</div>
 
-        <!-- Edit -->
-        <a href="{% url 'todo:todo_edit' todo.id %}">
-            ✏️ Edit
-        </a>
-        <span style="padding:10px" ></span>
-        <!-- Delete -->
-        <form method="post" action="{% url 'todo:todo_delete' todo.id %}" style="display:inline;">
-            {% csrf_token %}
-            <button type="submit" style="color:red;">
-                🗑 Delete
-            </button>
-        </form>
-        <span style="padding:10px" ></span>
-
-        <form method="post" action="{% url 'todo:todo_toggle' todo.id %}" style="display:inline;">
-            {% csrf_token %}
-        
-            {% if todo.completed %}
-                <button type="submit">↩ Undo</button>
-            {% else %}
-                <button type="submit">✔ Done</button>
-            {% endif %}
-        </form>
-    </div>
-{% endfor %}    
-</center>
+</body>
+</html>
