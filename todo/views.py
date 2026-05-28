@@ -1,5 +1,5 @@
-from django.shortcuts import render
-from django.views.generic import CreateView, ListView, DetailView, UpdateView
+from django.shortcuts import get_object_or_404
+from django.views.generic import ListView, DetailView, UpdateView, View
 from django.contrib.auth.mixins import LoginRequiredMixin
 from todo.models import Todo
 from django.urls import reverse_lazy
@@ -56,16 +56,11 @@ class TodoUpdateView(LoginRequiredMixin, UpdateView ):
     def get_queryset(self):
             return Todo.objects.filter(user=self.request.user)
     
-# class TodoCreateView(LoginRequiredMixin, CreateView):
-
-#     model = Todo
-
-#     fields = ["title", "description", "is_done"]
-
-#     template_name = "todo/todo_list.html"
-
-#     success_url = reverse_lazy("todo_list")
     
-#     def form_valid(self, form):
-#         form.instance.user = self.request.user
-#         return super().form_valid(form) 
+
+class TodoDeleteView(LoginRequiredMixin, View):
+
+    def post(self, request, pk):
+        todo = get_object_or_404(Todo, pk=pk, user=request.user)
+        todo.delete()
+        return redirect("todo:todo_list")
