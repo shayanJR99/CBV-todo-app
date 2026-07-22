@@ -39,6 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'todo',
     'accounts',
+    'rest_framework',
+    "django_filters",
 ]
 
 MIDDLEWARE = [
@@ -129,3 +131,13 @@ MEDIA_ROOT = BASE_DIR / 'media'
 
 # login
 LOGIN_REDIRECT_URL = "/todo/"
+
+
+
+REST_FRAMEWORK = {
+    'DEFAULT_FILTER_BACKENDS': [
+        'django_filters.rest_framework.DjangoFilterBackend', # فیلتر بر اساس فیلدها
+        'rest_framework.filters.SearchFilter',              # سرچ
+        'rest_framework.filters.OrderingFilter',            # مرتب‌سازی
+    ],
+}
