@@ -4,3 +4,10 @@ django-filter==26.1
 djangorestframework==3.17.1
 Markdown==3.10.2
 sqlparse==0.5.5
+
+djangorestframework-simplejwt
+drf-spectacular
+python-dotenv
+psycopg2-binary
+Pillow
+django-ratelimit

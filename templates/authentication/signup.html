@@ -20,7 +20,7 @@
             <div class="circle circle__orange"></div>
 
             <form
-                action="{% url 'accounts:signup' %}"
+                action="{% url 'authentication:signup' %}"
                 class="form"
                 method="post"
             >
@@ -44,16 +44,16 @@
                 {% endif %}
 
                 <div class="form__input">
-                    <label class="form__label" for="username">
-                        <b>Username</b>
+                    <label class="form__label" for="email">
+                        <b>email</b>
                     </label>
 
                     <input
                         class="input"
                         type="text"
-                        name="username"
+                        name="email"
                         id="username"
-                        placeholder="Enter your Username"
+                        placeholder="Enter your email"
                     />
                 </div>
 
@@ -86,7 +86,7 @@
                 </div>
 
                 <p>
-                    <a href="{% url 'accounts:login' %}"> Login </a>
+                    <a href="{% url 'authentication:login' %}"> Login </a>
                 </p>
 
                 <button class="submit" type="submit">Sign Up</button>
