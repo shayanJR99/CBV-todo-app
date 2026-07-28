@@ -1,14 +1,47 @@
-
 services:
   backend-todo:
     build: .
-    # restart: always
     container_name: backend-todo
-    command: python manage.py runserver 0.0.0.0:8000
+    command: python manage.py runserver 0.0.0.0:8000 && python manage.py migrate 
+    
     volumes:
       - ./:/app
     ports:
-      - "8888:8000"
+      - "8000:8000"
+    env_file:
+      - .env  
     environment:
       - SECRET_KEY=test
       - DEBUG=True
+      - DB_HOST=db
+      - EMAIL_HOST=smtp 
+    depends_on:
+      - db
+      - smtp
+
+  db:
+    image: postgres:16
+    container_name: drf_auth_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  smtp:
+    image: rnwood/smtp4dev:v3
+    container_name: drf_auth_smtp
+    restart: unless-stopped
+    ports:
+      - "5000:80"
+      - "2525:25"
+    volumes:
+      - smtp_data:/smtp4dev
+
+volumes:
+  postgres_data:
+  smtp_data:

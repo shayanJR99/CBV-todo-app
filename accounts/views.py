@@ -1,31 +1,26 @@
 from django.contrib.auth import get_user_model
-from django.shortcuts import render
-from django.contrib.auth.views import LoginView
-from django.views.generic import CreateView
+from django.contrib.auth.views import LoginView, LogoutView
 from django.urls import reverse_lazy
-from django.contrib.auth.views import LogoutView
-from django.contrib.auth.forms import UserCreationForm
-# Create your views here.
+from django.views.generic import CreateView
+
+from .forms import CustomAuthenticationForm, CustomUserCreationForm
+
 
 class LoginUser(LoginView):
-
     template_name = "accounts/login.html"
-    redirect_authenticated_user = "/todo/"        
-    
-    
+    authentication_form = CustomAuthenticationForm
+    redirect_authenticated_user = True  
+
+    def get_success_url(self):
+        return reverse_lazy("todo:list")  
+
+
 class LogoutUser(LogoutView):
+    next_page = reverse_lazy("accounts:login")
 
-    next_page = "accounts:login"
 
-    
 class SignupUser(CreateView):
-
     model = get_user_model()
-
-    form_class = UserCreationForm
-
+    form_class = CustomUserCreationForm 
     template_name = "accounts/signup.html"
-
-    success_url = reverse_lazy(
-        "accounts:login"
-    )
+    success_url = reverse_lazy("accounts:login")
