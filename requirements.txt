@@ -11,3 +11,8 @@ python-dotenv
 psycopg2-binary
 Pillow
 django-ratelimit
+
+pytest
+pytest-django
+pytest-mock
+pytest-cov

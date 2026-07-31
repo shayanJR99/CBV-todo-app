@@ -13,8 +13,8 @@ urlpatterns = [
     path('todo/', include('todo.urls')),
     path('auth/', include('authentication.urls')),
     
-    path("api/v1/auth/", include("authentication.api.v1.urls")),
-    path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
+    path("auth/api/v1/", include("authentication.api.v1.urls")),
+    path("schema/api/v1/", SpectacularAPIView.as_view(), name="schema"),
     path(
         "swagger/", SpectacularSwaggerView.as_view(url_name="schema"), name="swagger-ui"
     ),

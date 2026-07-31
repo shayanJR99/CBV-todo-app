@@ -5,7 +5,6 @@ from django.dispatch import receiver
 from .models import Profile
 
 
-# 👈 استفاده از settings.AUTH_USER_MODEL به جای get_user_model() برای جلوگیری از ارور
 @receiver(post_save, sender=settings.AUTH_USER_MODEL)
 def create_user_profile(sender, instance, created, **kwargs):
     if created:
