@@ -1,0 +1,3124 @@
+[
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "authenticate",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "permissions",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "viewsets",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "Profile",
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "isExtraImport": true,
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "isExtraImport": true,
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "Profile",
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "isExtraImport": true,
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "isExtraImport": true,
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "ModelSerializer",
+        "importPath": "rest_framework.serializers",
+        "description": "rest_framework.serializers",
+        "isExtraImport": true,
+        "detail": "rest_framework.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "APIView",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "RetrieveUpdateAPIView",
+        "importPath": "rest_framework.generics",
+        "description": "rest_framework.generics",
+        "isExtraImport": true,
+        "detail": "rest_framework.generics",
+        "documentation": {}
+    },
+    {
+        "label": "CreateAPIView",
+        "importPath": "rest_framework.generics",
+        "description": "rest_framework.generics",
+        "isExtraImport": true,
+        "detail": "rest_framework.generics",
+        "documentation": {}
+    },
+    {
+        "label": "CreateAPIView",
+        "importPath": "rest_framework.generics",
+        "description": "rest_framework.generics",
+        "isExtraImport": true,
+        "detail": "rest_framework.generics",
+        "documentation": {}
+    },
+    {
+        "label": "GenericAPIView",
+        "importPath": "rest_framework.generics",
+        "description": "rest_framework.generics",
+        "isExtraImport": true,
+        "detail": "rest_framework.generics",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "extend_schema",
+        "importPath": "drf_spectacular.utils",
+        "description": "drf_spectacular.utils",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.utils",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "reverse_lazy",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "reverse_lazy",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "reverse_lazy",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "pytest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest",
+        "description": "pytest",
+        "detail": "pytest",
+        "documentation": {}
+    },
+    {
+        "label": "APIClient",
+        "importPath": "rest_framework.test",
+        "description": "rest_framework.test",
+        "isExtraImport": true,
+        "detail": "rest_framework.test",
+        "documentation": {}
+    },
+    {
+        "label": "APIClient",
+        "importPath": "rest_framework.test",
+        "description": "rest_framework.test",
+        "isExtraImport": true,
+        "detail": "rest_framework.test",
+        "documentation": {}
+    },
+    {
+        "label": "APIClient",
+        "importPath": "rest_framework.test",
+        "description": "rest_framework.test",
+        "isExtraImport": true,
+        "detail": "rest_framework.test",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "UserAdmin",
+        "importPath": "django.contrib.auth.admin",
+        "description": "django.contrib.auth.admin",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.admin",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "BaseUserManager",
+        "importPath": "django.contrib.auth.base_user",
+        "description": "django.contrib.auth.base_user",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.base_user",
+        "documentation": {}
+    },
+    {
+        "label": "AbstractBaseUser",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "PermissionsMixin",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "post_save",
+        "importPath": "django.db.models.signals",
+        "description": "django.db.models.signals",
+        "isExtraImport": true,
+        "detail": "django.db.models.signals",
+        "documentation": {}
+    },
+    {
+        "label": "receiver",
+        "importPath": "django.dispatch",
+        "description": "django.dispatch",
+        "isExtraImport": true,
+        "detail": "django.dispatch",
+        "documentation": {}
+    },
+    {
+        "label": "LoginView",
+        "importPath": "django.contrib.auth.views",
+        "description": "django.contrib.auth.views",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.views",
+        "documentation": {}
+    },
+    {
+        "label": "LogoutView",
+        "importPath": "django.contrib.auth.views",
+        "description": "django.contrib.auth.views",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.views",
+        "documentation": {}
+    },
+    {
+        "label": "LoginView",
+        "importPath": "django.contrib.auth.views",
+        "description": "django.contrib.auth.views",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.views",
+        "documentation": {}
+    },
+    {
+        "label": "LogoutView",
+        "importPath": "django.contrib.auth.views",
+        "description": "django.contrib.auth.views",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.views",
+        "documentation": {}
+    },
+    {
+        "label": "CreateView",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "CreateView",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "ListView",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "DetailView",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "UpdateView",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "View",
+        "importPath": "django.views.generic",
+        "description": "django.views.generic",
+        "isExtraImport": true,
+        "detail": "django.views.generic",
+        "documentation": {}
+    },
+    {
+        "label": "method_decorator",
+        "importPath": "django.utils.decorators",
+        "description": "django.utils.decorators",
+        "isExtraImport": true,
+        "detail": "django.utils.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "method_decorator",
+        "importPath": "django.utils.decorators",
+        "description": "django.utils.decorators",
+        "isExtraImport": true,
+        "detail": "django.utils.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "method_decorator",
+        "importPath": "django.utils.decorators",
+        "description": "django.utils.decorators",
+        "isExtraImport": true,
+        "detail": "django.utils.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "method_decorator",
+        "importPath": "django.utils.decorators",
+        "description": "django.utils.decorators",
+        "isExtraImport": true,
+        "detail": "django.utils.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "ratelimit",
+        "importPath": "django_ratelimit.decorators",
+        "description": "django_ratelimit.decorators",
+        "isExtraImport": true,
+        "detail": "django_ratelimit.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "ratelimit",
+        "importPath": "django_ratelimit.decorators",
+        "description": "django_ratelimit.decorators",
+        "isExtraImport": true,
+        "detail": "django_ratelimit.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "ratelimit",
+        "importPath": "django_ratelimit.decorators",
+        "description": "django_ratelimit.decorators",
+        "isExtraImport": true,
+        "detail": "django_ratelimit.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "ratelimit",
+        "importPath": "django_ratelimit.decorators",
+        "description": "django_ratelimit.decorators",
+        "isExtraImport": true,
+        "detail": "django_ratelimit.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "ChangePasswordSerializer",
+        "importPath": "authentication.api.v1.serializers.change_password",
+        "description": "authentication.api.v1.serializers.change_password",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.change_password",
+        "documentation": {}
+    },
+    {
+        "label": "ChangePasswordService",
+        "importPath": "authentication.services.change_password",
+        "description": "authentication.services.change_password",
+        "isExtraImport": true,
+        "detail": "authentication.services.change_password",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "isExtraImport": true,
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "LoginSerializer",
+        "importPath": "authentication.api.v1.serializers.login",
+        "description": "authentication.api.v1.serializers.login",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.login",
+        "documentation": {}
+    },
+    {
+        "label": "TokenResponseSerializer",
+        "importPath": "authentication.api.v1.serializers.login",
+        "description": "authentication.api.v1.serializers.login",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.login",
+        "documentation": {}
+    },
+    {
+        "label": "TokenError",
+        "importPath": "rest_framework_simplejwt.exceptions",
+        "description": "rest_framework_simplejwt.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetRequestSerializer",
+        "importPath": "authentication.api.v1.serializers.password_reset",
+        "description": "authentication.api.v1.serializers.password_reset",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetConfirmSerializer",
+        "importPath": "authentication.api.v1.serializers.password_reset",
+        "description": "authentication.api.v1.serializers.password_reset",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetService",
+        "importPath": "authentication.services.password_reset",
+        "description": "authentication.services.password_reset",
+        "isExtraImport": true,
+        "detail": "authentication.services.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterSerializer",
+        "importPath": "authentication.api.v1.serializers.register",
+        "description": "authentication.api.v1.serializers.register",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.register",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterService",
+        "importPath": "authentication.services.register",
+        "description": "authentication.services.register",
+        "isExtraImport": true,
+        "detail": "authentication.services.register",
+        "documentation": {}
+    },
+    {
+        "label": "ResendVerificationSerializer",
+        "importPath": "authentication.api.v1.serializers.resend_verification",
+        "description": "authentication.api.v1.serializers.resend_verification",
+        "isExtraImport": true,
+        "detail": "authentication.api.v1.serializers.resend_verification",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationService",
+        "importPath": "authentication.services.verify_email",
+        "description": "authentication.services.verify_email",
+        "isExtraImport": true,
+        "detail": "authentication.services.verify_email",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationService",
+        "importPath": "authentication.services.verify_email",
+        "description": "authentication.services.verify_email",
+        "isExtraImport": true,
+        "detail": "authentication.services.verify_email",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationService",
+        "importPath": "authentication.services.verify_email",
+        "description": "authentication.services.verify_email",
+        "isExtraImport": true,
+        "detail": "authentication.services.verify_email",
+        "documentation": {}
+    },
+    {
+        "label": "MyProfileAPIView",
+        "importPath": "accounts.api.v1.views",
+        "description": "accounts.api.v1.views",
+        "isExtraImport": true,
+        "detail": "accounts.api.v1.views",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "rest_framework.exceptions",
+        "description": "rest_framework.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetToken",
+        "importPath": "authentication.models",
+        "description": "authentication.models",
+        "isExtraImport": true,
+        "detail": "authentication.models",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationToken",
+        "importPath": "authentication.models",
+        "description": "authentication.models",
+        "isExtraImport": true,
+        "detail": "authentication.models",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetToken",
+        "importPath": "authentication.models",
+        "description": "authentication.models",
+        "isExtraImport": true,
+        "detail": "authentication.models",
+        "documentation": {}
+    },
+    {
+        "label": "EmailService",
+        "importPath": "emails.services",
+        "description": "emails.services",
+        "isExtraImport": true,
+        "detail": "emails.services",
+        "documentation": {}
+    },
+    {
+        "label": "EmailService",
+        "importPath": "emails.services",
+        "description": "emails.services",
+        "isExtraImport": true,
+        "detail": "emails.services",
+        "documentation": {}
+    },
+    {
+        "label": "EmailService",
+        "importPath": "emails.services",
+        "description": "emails.services",
+        "isExtraImport": true,
+        "detail": "emails.services",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "forms",
+        "importPath": "django",
+        "description": "django",
+        "isExtraImport": true,
+        "detail": "django",
+        "documentation": {}
+    },
+    {
+        "label": "UserCreationForm",
+        "importPath": "django.contrib.auth.forms",
+        "description": "django.contrib.auth.forms",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.forms",
+        "documentation": {}
+    },
+    {
+        "label": "AuthenticationForm",
+        "importPath": "django.contrib.auth.forms",
+        "description": "django.contrib.auth.forms",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.forms",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "SpectacularAPIView",
+        "importPath": "drf_spectacular.views",
+        "description": "drf_spectacular.views",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.views",
+        "documentation": {}
+    },
+    {
+        "label": "SpectacularSwaggerView",
+        "importPath": "drf_spectacular.views",
+        "description": "drf_spectacular.views",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.views",
+        "documentation": {}
+    },
+    {
+        "label": "SpectacularRedocView",
+        "importPath": "drf_spectacular.views",
+        "description": "drf_spectacular.views",
+        "isExtraImport": true,
+        "detail": "drf_spectacular.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "EmailMultiAlternatives",
+        "importPath": "django.core.mail",
+        "description": "django.core.mail",
+        "isExtraImport": true,
+        "detail": "django.core.mail",
+        "documentation": {}
+    },
+    {
+        "label": "render_to_string",
+        "importPath": "django.template.loader",
+        "description": "django.template.loader",
+        "isExtraImport": true,
+        "detail": "django.template.loader",
+        "documentation": {}
+    },
+    {
+        "label": "strip_tags",
+        "importPath": "django.utils.html",
+        "description": "django.utils.html",
+        "isExtraImport": true,
+        "detail": "django.utils.html",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "get_object_or_404",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "PageNumberPagination",
+        "importPath": "rest_framework.pagination",
+        "description": "rest_framework.pagination",
+        "isExtraImport": true,
+        "detail": "rest_framework.pagination",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "isExtraImport": true,
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "DefaultRouter",
+        "importPath": "rest_framework.routers",
+        "description": "rest_framework.routers",
+        "isExtraImport": true,
+        "detail": "rest_framework.routers",
+        "documentation": {}
+    },
+    {
+        "label": "DjangoFilterBackend",
+        "importPath": "django_filters.rest_framework",
+        "description": "django_filters.rest_framework",
+        "isExtraImport": true,
+        "detail": "django_filters.rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "SearchFilter",
+        "importPath": "rest_framework.filters",
+        "description": "rest_framework.filters",
+        "isExtraImport": true,
+        "detail": "rest_framework.filters",
+        "documentation": {}
+    },
+    {
+        "label": "OrderingFilter",
+        "importPath": "rest_framework.filters",
+        "description": "rest_framework.filters",
+        "isExtraImport": true,
+        "detail": "rest_framework.filters",
+        "documentation": {}
+    },
+    {
+        "label": "LoginRequiredMixin",
+        "importPath": "django.contrib.auth.mixins",
+        "description": "django.contrib.auth.mixins",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.mixins",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "MyProfileSerializer",
+        "kind": 6,
+        "importPath": "accounts.api.v1.serializers.my_profile",
+        "description": "accounts.api.v1.serializers.my_profile",
+        "peekOfCode": "class MyProfileSerializer(serializers.ModelSerializer):\n    user = UserSerializer(read_only=True)\n    class Meta:\n        model = Profile\n        fields = [\n            \"first_name\",\n            \"last_name\",\n            \"avatar\",\n            \"bio\",\n            \"phone_number\",",
+        "detail": "accounts.api.v1.serializers.my_profile",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "accounts.api.v1.serializers.my_profile",
+        "description": "accounts.api.v1.serializers.my_profile",
+        "peekOfCode": "User = get_user_model()\nclass MyProfileSerializer(serializers.ModelSerializer):\n    user = UserSerializer(read_only=True)\n    class Meta:\n        model = Profile\n        fields = [\n            \"first_name\",\n            \"last_name\",\n            \"avatar\",\n            \"bio\",",
+        "detail": "accounts.api.v1.serializers.my_profile",
+        "documentation": {}
+    },
+    {
+        "label": "ProfileSerializer",
+        "kind": 6,
+        "importPath": "accounts.api.v1.serializers.profile",
+        "description": "accounts.api.v1.serializers.profile",
+        "peekOfCode": "class ProfileSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Profile\n        fields = [\n            \"first_name\",\n            \"last_name\",\n            \"avatar\",\n            \"bio\",\n            \"phone_number\",\n        ]",
+        "detail": "accounts.api.v1.serializers.profile",
+        "documentation": {}
+    },
+    {
+        "label": "UserSerializer",
+        "kind": 6,
+        "importPath": "accounts.api.v1.serializers.user",
+        "description": "accounts.api.v1.serializers.user",
+        "peekOfCode": "class UserSerializer(ModelSerializer):\n    class Meta:\n        model = User\n        fields = [\"id\", \"email\", \"is_active\", \"is_staff\", \"is_verified\"]",
+        "detail": "accounts.api.v1.serializers.user",
+        "documentation": {}
+    },
+    {
+        "label": "MyProfileAPIView",
+        "kind": 6,
+        "importPath": "accounts.api.v1.views.my_profile",
+        "description": "accounts.api.v1.views.my_profile",
+        "peekOfCode": "class MyProfileAPIView(RetrieveUpdateAPIView):\n    serializer_class = MyProfileSerializer\n    permission_classes = [IsAuthenticated]\n    def get_object(self):\n        return self.request.user.profile",
+        "detail": "accounts.api.v1.views.my_profile",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "accounts.api.v1.urls",
+        "description": "accounts.api.v1.urls",
+        "peekOfCode": "urlpatterns = []",
+        "detail": "accounts.api.v1.urls",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "accounts.migrations.0001_initial",
+        "description": "accounts.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        (\"auth\", \"0012_alter_user_first_name_max_length\"),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name=\"User\",\n            fields=[\n                (",
+        "detail": "accounts.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "accounts.migrations.0002_remove_user_first_name_remove_user_last_name_profile",
+        "description": "accounts.migrations.0002_remove_user_first_name_remove_user_last_name_profile",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"accounts\", \"0001_initial\"),\n    ]\n    operations = [\n        migrations.RemoveField(\n            model_name=\"user\",\n            name=\"first_name\",\n        ),\n        migrations.RemoveField(",
+        "detail": "accounts.migrations.0002_remove_user_first_name_remove_user_last_name_profile",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 2,
+        "importPath": "accounts.tests.conftest",
+        "description": "accounts.tests.conftest",
+        "peekOfCode": "def user(db):\n    return User.objects.create_user(\n        email=\"test@test.com\", password=\"12345678\", is_verified=True\n    )\n@pytest.fixture\ndef api_client():\n    return APIClient()\n@pytest.fixture\ndef auth_client(user):\n    refresh = RefreshToken.for_user(user)",
+        "detail": "accounts.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "api_client",
+        "kind": 2,
+        "importPath": "accounts.tests.conftest",
+        "description": "accounts.tests.conftest",
+        "peekOfCode": "def api_client():\n    return APIClient()\n@pytest.fixture\ndef auth_client(user):\n    refresh = RefreshToken.for_user(user)\n    client = APIClient()\n    client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return client",
+        "detail": "accounts.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "auth_client",
+        "kind": 2,
+        "importPath": "accounts.tests.conftest",
+        "description": "accounts.tests.conftest",
+        "peekOfCode": "def auth_client(user):\n    refresh = RefreshToken.for_user(user)\n    client = APIClient()\n    client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return client",
+        "detail": "accounts.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "accounts.tests.conftest",
+        "description": "accounts.tests.conftest",
+        "peekOfCode": "User = get_user_model()\n@pytest.fixture\ndef user(db):\n    return User.objects.create_user(\n        email=\"test@test.com\", password=\"12345678\", is_verified=True\n    )\n@pytest.fixture\ndef api_client():\n    return APIClient()\n@pytest.fixture",
+        "detail": "accounts.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "TestMyProfileAPI",
+        "kind": 6,
+        "importPath": "accounts.tests.test_my_profile_api",
+        "description": "accounts.tests.test_my_profile_api",
+        "peekOfCode": "class TestMyProfileAPI:\n    def test_get_profile(self, auth_client, user):\n        response = auth_client.get(\"/auth/api/v1/me/\")\n        assert response.status_code == 200\n        assert response.data[\"user\"][\"email\"] == user.email\n    def test_update_profile(self, auth_client, user):\n        data = {\n            \"first_name\": \"Shayan\",\n            \"last_name\": \"Developer\",\n            \"bio\": \"Backend developer\",",
+        "detail": "accounts.tests.test_my_profile_api",
+        "documentation": {}
+    },
+    {
+        "label": "CustomUserAdmin",
+        "kind": 6,
+        "importPath": "accounts.admin",
+        "description": "accounts.admin",
+        "peekOfCode": "class CustomUserAdmin(UserAdmin):\n    model = User\n    ordering = (\"email\",)\n    list_display = (\n        \"email\",\n        \"is_verified\",\n        \"is_staff\",\n        \"is_active\",\n    )\n    fieldsets = (",
+        "detail": "accounts.admin",
+        "documentation": {}
+    },
+    {
+        "label": "AccountsConfig",
+        "kind": 6,
+        "importPath": "accounts.apps",
+        "description": "accounts.apps",
+        "peekOfCode": "class AccountsConfig(AppConfig):\n    default_auto_field = \"django.db.models.BigAutoField\"\n    name = \"accounts\"\n    def ready(self):\n        import accounts.signals",
+        "detail": "accounts.apps",
+        "documentation": {}
+    },
+    {
+        "label": "UserManager",
+        "kind": 6,
+        "importPath": "accounts.managers",
+        "description": "accounts.managers",
+        "peekOfCode": "class UserManager(BaseUserManager):\n    def create_user(self, email, password=None, **extra_fields):\n        if not email:\n            raise ValueError(\"Email is required\")\n        email = self.normalize_email(email)\n        user = self.model(email=email, **extra_fields)\n        user.set_password(password)\n        user.save(using=self._db)\n        return user\n    def create_superuser(self, email, password=None, **extra_fields):",
+        "detail": "accounts.managers",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "peekOfCode": "class User(AbstractBaseUser, PermissionsMixin):\n    email = models.EmailField(unique=True)\n    is_active = models.BooleanField(default=True)\n    is_staff = models.BooleanField(default=False)\n    is_verified = models.BooleanField(default=False)\n    created_at = models.DateTimeField(auto_now_add=True)\n    updated_at = models.DateTimeField(auto_now=True)\n    USERNAME_FIELD = \"email\"\n    REQUIRED_FIELDS = []\n    objects = UserManager()",
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "Profile",
+        "kind": 6,
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "peekOfCode": "class Profile(models.Model):\n    user = models.OneToOneField(\n        settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name=\"profile\"\n    )\n    first_name = models.CharField(max_length=150, blank=True)\n    last_name = models.CharField(max_length=150, blank=True)\n    avatar = models.ImageField(upload_to=\"profiles/\", null=True, blank=True)\n    bio = models.TextField(blank=True)\n    phone_number = models.CharField(max_length=20, blank=True)\n    created_at = models.DateTimeField(auto_now_add=True)",
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "create_user_profile",
+        "kind": 2,
+        "importPath": "accounts.signals",
+        "description": "accounts.signals",
+        "peekOfCode": "def create_user_profile(sender, instance, created, **kwargs):\n    if created:\n        Profile.objects.create(user=instance)",
+        "detail": "accounts.signals",
+        "documentation": {}
+    },
+    {
+        "label": "LoginUser",
+        "kind": 6,
+        "importPath": "accounts.views",
+        "description": "accounts.views",
+        "peekOfCode": "class LoginUser(LoginView):\n    template_name = \"accounts/login.html\"\n    authentication_form = CustomAuthenticationForm\n    redirect_authenticated_user = True\n    def get_success_url(self):\n        return reverse_lazy(\"todo:list\")\nclass LogoutUser(LogoutView):\n    next_page = reverse_lazy(\"accounts:login\")\nclass SignupUser(CreateView):\n    model = get_user_model()",
+        "detail": "accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "LogoutUser",
+        "kind": 6,
+        "importPath": "accounts.views",
+        "description": "accounts.views",
+        "peekOfCode": "class LogoutUser(LogoutView):\n    next_page = reverse_lazy(\"accounts:login\")\nclass SignupUser(CreateView):\n    model = get_user_model()\n    form_class = CustomUserCreationForm\n    template_name = \"accounts/signup.html\"\n    success_url = reverse_lazy(\"accounts:login\")",
+        "detail": "accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "SignupUser",
+        "kind": 6,
+        "importPath": "accounts.views",
+        "description": "accounts.views",
+        "peekOfCode": "class SignupUser(CreateView):\n    model = get_user_model()\n    form_class = CustomUserCreationForm\n    template_name = \"accounts/signup.html\"\n    success_url = reverse_lazy(\"accounts:login\")",
+        "detail": "accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "ChangePasswordSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.change_password",
+        "description": "authentication.api.v1.serializers.change_password",
+        "peekOfCode": "class ChangePasswordSerializer(serializers.Serializer):\n    old_password = serializers.CharField(write_only=True)\n    new_password = serializers.CharField(write_only=True, min_length=8)\n    new_password2 = serializers.CharField(write_only=True, min_length=8)\n    def validate_old_password(self, value):\n        user = self.context[\"request\"].user\n        if not user.check_password(value):\n            raise serializers.ValidationError(\"Old password is incorrect.\")\n        return value\n    def validate(self, attrs):",
+        "detail": "authentication.api.v1.serializers.change_password",
+        "documentation": {}
+    },
+    {
+        "label": "LoginSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.login",
+        "description": "authentication.api.v1.serializers.login",
+        "peekOfCode": "class LoginSerializer(serializers.Serializer):\n    email = serializers.EmailField()\n    password = serializers.CharField(write_only=True)\n    def validate(self, attrs):\n        user = authenticate(email=attrs[\"email\"], password=attrs[\"password\"])\n        if not user:\n            raise serializers.ValidationError(\"Invalid email or password.\")\n        if not user.is_verified:\n            raise serializers.ValidationError(\"Email is not verified.\")\n        attrs[\"user\"] = user",
+        "detail": "authentication.api.v1.serializers.login",
+        "documentation": {}
+    },
+    {
+        "label": "TokenResponseSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.login",
+        "description": "authentication.api.v1.serializers.login",
+        "peekOfCode": "class TokenResponseSerializer(serializers.Serializer):\n    refresh = serializers.CharField()\n    access = serializers.CharField()",
+        "detail": "authentication.api.v1.serializers.login",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetRequestSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.password_reset",
+        "description": "authentication.api.v1.serializers.password_reset",
+        "peekOfCode": "class PasswordResetRequestSerializer(serializers.Serializer):\n    email = serializers.EmailField()\nclass PasswordResetConfirmSerializer(serializers.Serializer):\n    token = serializers.UUIDField()\n    new_password = serializers.CharField(min_length=8, write_only=True)\n    new_password2 = serializers.CharField(min_length=8, write_only=True)\n    def validate(self, attrs):\n        if attrs[\"new_password\"] != attrs[\"new_password2\"]:\n            raise serializers.ValidationError(\n                {\"new_password\": \"Passwords do not match.\"}",
+        "detail": "authentication.api.v1.serializers.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetConfirmSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.password_reset",
+        "description": "authentication.api.v1.serializers.password_reset",
+        "peekOfCode": "class PasswordResetConfirmSerializer(serializers.Serializer):\n    token = serializers.UUIDField()\n    new_password = serializers.CharField(min_length=8, write_only=True)\n    new_password2 = serializers.CharField(min_length=8, write_only=True)\n    def validate(self, attrs):\n        if attrs[\"new_password\"] != attrs[\"new_password2\"]:\n            raise serializers.ValidationError(\n                {\"new_password\": \"Passwords do not match.\"}\n            )\n        return attrs",
+        "detail": "authentication.api.v1.serializers.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.register",
+        "description": "authentication.api.v1.serializers.register",
+        "peekOfCode": "class RegisterSerializer(serializers.Serializer):\n    email = serializers.EmailField()\n    password = serializers.CharField(write_only=True, min_length=8)\n    password1 = serializers.CharField(write_only=True)\n    def validate_email(self, value):\n        from django.contrib.auth import get_user_model\n        User = get_user_model()\n        if User.objects.filter(email=value).exists():\n            raise serializers.ValidationError(\"User already exists.\")\n        return value",
+        "detail": "authentication.api.v1.serializers.register",
+        "documentation": {}
+    },
+    {
+        "label": "ResendVerificationSerializer",
+        "kind": 6,
+        "importPath": "authentication.api.v1.serializers.resend_verification",
+        "description": "authentication.api.v1.serializers.resend_verification",
+        "peekOfCode": "class ResendVerificationSerializer(serializers.Serializer):\n    email = serializers.EmailField()",
+        "detail": "authentication.api.v1.serializers.resend_verification",
+        "documentation": {}
+    },
+    {
+        "label": "ChangePasswordAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.change_password",
+        "description": "authentication.api.v1.views.change_password",
+        "peekOfCode": "class ChangePasswordAPIView(APIView):\n    permission_classes = [IsAuthenticated]\n    @extend_schema(request=ChangePasswordSerializer, responses={200: MessageSerializer})\n    def post(self, request):\n        serializer = ChangePasswordSerializer(\n            data=request.data, context={\"request\": request}\n        )\n        serializer.is_valid(raise_exception=True)\n        ChangePasswordService.execute(\n            user=request.user, new_password=serializer.validated_data[\"new_password\"]",
+        "detail": "authentication.api.v1.views.change_password",
+        "documentation": {}
+    },
+    {
+        "label": "LoginAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.login",
+        "description": "authentication.api.v1.views.login",
+        "peekOfCode": "class LoginAPIView(CreateAPIView):\n    serializer_class = LoginSerializer\n    @extend_schema(responses=TokenResponseSerializer)\n    def create(self, request, *args, **kwargs):\n        serializer = self.get_serializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        user = serializer.validated_data[\"user\"]\n        refresh = RefreshToken.for_user(user)\n        return Response(\n            {",
+        "detail": "authentication.api.v1.views.login",
+        "documentation": {}
+    },
+    {
+        "label": "LogoutAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.logout",
+        "description": "authentication.api.v1.views.logout",
+        "peekOfCode": "class LogoutAPIView(APIView):\n    permission_classes = [IsAuthenticated]\n    @extend_schema(\n        request={\n            \"application/json\": {\n                \"type\": \"object\",\n                \"properties\": {\"refresh\": {\"type\": \"string\"}},\n                \"required\": [\"refresh\"],\n            }\n        },",
+        "detail": "authentication.api.v1.views.logout",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetRequestAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.password_reset",
+        "description": "authentication.api.v1.views.password_reset",
+        "peekOfCode": "class PasswordResetRequestAPIView(APIView):\n    @extend_schema(\n        request=PasswordResetRequestSerializer, responses={200: MessageSerializer}\n    )\n    def post(self, request):\n        serializer = PasswordResetRequestSerializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        PasswordResetService.request_reset(email=serializer.validated_data[\"email\"])\n        return Response(\n            {",
+        "detail": "authentication.api.v1.views.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetConfirmAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.password_reset",
+        "description": "authentication.api.v1.views.password_reset",
+        "peekOfCode": "class PasswordResetConfirmAPIView(APIView):\n    @extend_schema(\n        request=PasswordResetConfirmSerializer, responses={200: MessageSerializer}\n    )\n    def post(self, request):\n        serializer = PasswordResetConfirmSerializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        PasswordResetService.reset_password(\n            token=serializer.validated_data[\"token\"],\n            new_password=serializer.validated_data[\"new_password\"],",
+        "detail": "authentication.api.v1.views.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.register",
+        "description": "authentication.api.v1.views.register",
+        "peekOfCode": "class RegisterAPIView(CreateAPIView):\n    serializer_class = RegisterSerializer\n    @extend_schema(responses={201: MessageSerializer})\n    def create(self, request, *args, **kwargs):\n        serializer = self.get_serializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        data = serializer.validated_data\n        data.pop(\"password1\")\n        RegisterService.execute(**data)\n        return Response(",
+        "detail": "authentication.api.v1.views.register",
+        "documentation": {}
+    },
+    {
+        "label": "ResendVerificationAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.resend_verification",
+        "description": "authentication.api.v1.views.resend_verification",
+        "peekOfCode": "class ResendVerificationAPIView(APIView):\n    @extend_schema(\n        request=ResendVerificationSerializer, responses={200: MessageSerializer}\n    )\n    def post(self, request):\n        serializer = ResendVerificationSerializer(data=request.data)\n        serializer.is_valid(raise_exception=True)\n        EmailVerificationService.resend(email=serializer.validated_data[\"email\"])\n        return Response(\n            {",
+        "detail": "authentication.api.v1.views.resend_verification",
+        "documentation": {}
+    },
+    {
+        "label": "VerifyEmailAPIView",
+        "kind": 6,
+        "importPath": "authentication.api.v1.views.verify_email",
+        "description": "authentication.api.v1.views.verify_email",
+        "peekOfCode": "class VerifyEmailAPIView(GenericAPIView):\n    serializer_class = None\n    def get(self, request, token):\n        EmailVerificationService.verify(token)\n        return Response(\n            {\"message\": \"Email verified successfully.\"}, status=status.HTTP_200_OK\n        )",
+        "detail": "authentication.api.v1.views.verify_email",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "authentication.api.v1.urls",
+        "description": "authentication.api.v1.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"register/\", RegisterAPIView.as_view(), name=\"register\"),\n    path(\n        \"verify-email/<uuid:token>/\", VerifyEmailAPIView.as_view(), name=\"verify-email\"\n    ),\n    path(\"login/\", LoginAPIView.as_view(), name=\"login\"),\n    path(\"me/\", MyProfileAPIView.as_view(), name=\"me\"),\n    path(\n        \"resend-verification/\",\n        ResendVerificationAPIView.as_view(),",
+        "detail": "authentication.api.v1.urls",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "authentication.migrations.0001_initial",
+        "description": "authentication.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name=\"EmailVerificationToken\",\n            fields=[\n                (",
+        "detail": "authentication.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "authentication.migrations.0002_passwordresettoken",
+        "description": "authentication.migrations.0002_passwordresettoken",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"authentication\", \"0001_initial\"),\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name=\"PasswordResetToken\",\n            fields=[\n                (",
+        "detail": "authentication.migrations.0002_passwordresettoken",
+        "documentation": {}
+    },
+    {
+        "label": "ChangePasswordService",
+        "kind": 6,
+        "importPath": "authentication.services.change_password",
+        "description": "authentication.services.change_password",
+        "peekOfCode": "class ChangePasswordService:\n    @staticmethod\n    def execute(user, new_password: str):\n        user.set_password(new_password)\n        user.save()\n        return user",
+        "detail": "authentication.services.change_password",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetService",
+        "kind": 6,
+        "importPath": "authentication.services.password_reset",
+        "description": "authentication.services.password_reset",
+        "peekOfCode": "class PasswordResetService:\n    @staticmethod\n    def request_reset(email: str):\n        try:\n            user = User.objects.get(email=email)\n            print(\">>> User found:\", user.email)  # ← این خط\n        except User.DoesNotExist:\n            print(\">>> User NOT found\")  # ← این خط\n            return\n        PasswordResetToken.objects.filter(user=user).delete()",
+        "detail": "authentication.services.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "authentication.services.password_reset",
+        "description": "authentication.services.password_reset",
+        "peekOfCode": "User = get_user_model()\nclass PasswordResetService:\n    @staticmethod\n    def request_reset(email: str):\n        try:\n            user = User.objects.get(email=email)\n            print(\">>> User found:\", user.email)  # ← این خط\n        except User.DoesNotExist:\n            print(\">>> User NOT found\")  # ← این خط\n            return",
+        "detail": "authentication.services.password_reset",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterService",
+        "kind": 6,
+        "importPath": "authentication.services.register",
+        "description": "authentication.services.register",
+        "peekOfCode": "class RegisterService:\n    @staticmethod\n    def execute(*, email, password, first_name=\"\", last_name=\"\"):\n        user = User.objects.create_user(\n            email=email,\n            password=password,\n        )\n        user.profile.first_name = first_name\n        user.profile.last_name = last_name\n        user.profile.save(",
+        "detail": "authentication.services.register",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "authentication.services.register",
+        "description": "authentication.services.register",
+        "peekOfCode": "User = get_user_model()\nclass RegisterService:\n    @staticmethod\n    def execute(*, email, password, first_name=\"\", last_name=\"\"):\n        user = User.objects.create_user(\n            email=email,\n            password=password,\n        )\n        user.profile.first_name = first_name\n        user.profile.last_name = last_name",
+        "detail": "authentication.services.register",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationService",
+        "kind": 6,
+        "importPath": "authentication.services.verify_email",
+        "description": "authentication.services.verify_email",
+        "peekOfCode": "class EmailVerificationService:\n    @staticmethod\n    def create_token(user):\n        token = EmailVerificationToken.objects.create(\n            user=user, expires_at=timezone.now() + timezone.timedelta(hours=24)\n        )\n        return token\n    @staticmethod\n    def verify(token):\n        try:",
+        "detail": "authentication.services.verify_email",
+        "documentation": {}
+    },
+    {
+        "label": "api_client",
+        "kind": 2,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "def api_client():\n    return APIClient()\n@pytest.fixture\ndef user(db):\n    return User.objects.create_user(\n        email=\"test@example.com\", password=\"StrongPass123\", is_verified=True\n    )\n@pytest.fixture\ndef unverified_user(db):\n    return User.objects.create_user(",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 2,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "def user(db):\n    return User.objects.create_user(\n        email=\"test@example.com\", password=\"StrongPass123\", is_verified=True\n    )\n@pytest.fixture\ndef unverified_user(db):\n    return User.objects.create_user(\n        email=\"unverified@example.com\", password=\"StrongPass123\", is_verified=False\n    )\n@pytest.fixture",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "unverified_user",
+        "kind": 2,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "def unverified_user(db):\n    return User.objects.create_user(\n        email=\"unverified@example.com\", password=\"StrongPass123\", is_verified=False\n    )\n@pytest.fixture\ndef auth_client(api_client, user):\n    refresh = RefreshToken.for_user(user)\n    api_client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return api_client\n@pytest.fixture",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "auth_client",
+        "kind": 2,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "def auth_client(api_client, user):\n    refresh = RefreshToken.for_user(user)\n    api_client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return api_client\n@pytest.fixture\ndef refresh_token(user):\n    return str(RefreshToken.for_user(user))",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "refresh_token",
+        "kind": 2,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "def refresh_token(user):\n    return str(RefreshToken.for_user(user))",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "authentication.tests.conftest",
+        "description": "authentication.tests.conftest",
+        "peekOfCode": "User = get_user_model()\n@pytest.fixture\ndef api_client():\n    return APIClient()\n@pytest.fixture\ndef user(db):\n    return User.objects.create_user(\n        email=\"test@example.com\", password=\"StrongPass123\", is_verified=True\n    )\n@pytest.fixture",
+        "detail": "authentication.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "test_change_password",
+        "kind": 2,
+        "importPath": "authentication.tests.test_change_password_api",
+        "description": "authentication.tests.test_change_password_api",
+        "peekOfCode": "def test_change_password(auth_client):\n    response = auth_client.post(\n        \"/auth/api/v1/change-password/\",\n        {\n            \"old_password\": \"StrongPass123\",\n            \"new_password\": \"NewStrong123\",\n            \"new_password2\": \"NewStrong123\",\n        },\n    )\n    assert response.status_code == 200",
+        "detail": "authentication.tests.test_change_password_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_change_password_wrong_old_password",
+        "kind": 2,
+        "importPath": "authentication.tests.test_change_password_api",
+        "description": "authentication.tests.test_change_password_api",
+        "peekOfCode": "def test_change_password_wrong_old_password(auth_client):\n    response = auth_client.post(\n        \"/auth/api/v1/change-password/\",\n        {\n            \"old_password\": \"Wrong\",\n            \"new_password\": \"NewStrong123\",\n            \"new_password2\": \"NewStrong123\",\n        },\n    )\n    assert response.status_code == 400",
+        "detail": "authentication.tests.test_change_password_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_login_success",
+        "kind": 2,
+        "importPath": "authentication.tests.test_login_api",
+        "description": "authentication.tests.test_login_api",
+        "peekOfCode": "def test_login_success(api_client, user):\n    response = api_client.post(\n        \"/auth/api/v1/login/\", {\"email\": user.email, \"password\": \"StrongPass123\"}\n    )\n    assert response.status_code == 200\n    assert \"access\" in response.data\n    assert \"refresh\" in response.data\n@pytest.mark.django_db\ndef test_login_wrong_password(api_client, user):\n    response = api_client.post(",
+        "detail": "authentication.tests.test_login_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_login_wrong_password",
+        "kind": 2,
+        "importPath": "authentication.tests.test_login_api",
+        "description": "authentication.tests.test_login_api",
+        "peekOfCode": "def test_login_wrong_password(api_client, user):\n    response = api_client.post(\n        \"/auth/api/v1/login/\", {\"email\": user.email, \"password\": \"WrongPassword\"}\n    )\n    assert response.status_code == 400",
+        "detail": "authentication.tests.test_login_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_logout_success",
+        "kind": 2,
+        "importPath": "authentication.tests.test_logout_api",
+        "description": "authentication.tests.test_logout_api",
+        "peekOfCode": "def test_logout_success(auth_client, refresh_token):\n    response = auth_client.post(\"/auth/api/v1/logout/\", {\"refresh\": refresh_token})\n    assert response.status_code == 205\n@pytest.mark.django_db\ndef test_logout_without_refresh_token(auth_client):\n    response = auth_client.post(\"/auth/api/v1/logout/\", {})\n    assert response.status_code == 400",
+        "detail": "authentication.tests.test_logout_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_logout_without_refresh_token",
+        "kind": 2,
+        "importPath": "authentication.tests.test_logout_api",
+        "description": "authentication.tests.test_logout_api",
+        "peekOfCode": "def test_logout_without_refresh_token(auth_client):\n    response = auth_client.post(\"/auth/api/v1/logout/\", {})\n    assert response.status_code == 400",
+        "detail": "authentication.tests.test_logout_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_password_reset_request",
+        "kind": 2,
+        "importPath": "authentication.tests.test_password_reset_api",
+        "description": "authentication.tests.test_password_reset_api",
+        "peekOfCode": "def test_password_reset_request(api_client, mocker):\n    mocker.patch(\n        \"authentication.api.v1.views.password_reset.PasswordResetService.request_reset\"\n    )\n    response = api_client.post(\n        \"/auth/api/v1/password-reset/\", {\"email\": \"test@example.com\"}\n    )\n    assert response.status_code == 200\n    assert \"message\" in response.data",
+        "detail": "authentication.tests.test_password_reset_api",
+        "documentation": {}
+    },
+    {
+        "label": "TestPasswordResetConfirmAPI",
+        "kind": 6,
+        "importPath": "authentication.tests.test_password_reset_confirm_api",
+        "description": "authentication.tests.test_password_reset_confirm_api",
+        "peekOfCode": "class TestPasswordResetConfirmAPI:\n    def test_password_reset_confirm_success(self, api_client, user):\n        token = PasswordResetToken.objects.create(\n            user=user, expires_at=timezone.now() + timedelta(hours=1)\n        )\n        response = api_client.post(\n            \"/auth/api/v1/password-reset-confirm/\",\n            {\n                \"token\": str(token.token),\n                \"new_password\": \"NewPassword123\",",
+        "detail": "authentication.tests.test_password_reset_confirm_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_change_password_without_token",
+        "kind": 2,
+        "importPath": "authentication.tests.test_permissions_api",
+        "description": "authentication.tests.test_permissions_api",
+        "peekOfCode": "def test_change_password_without_token(api_client):\n    response = api_client.post(\n        \"/auth/api/v1/change-password/\",\n        {\n            \"old_password\": \"12345678\",\n            \"new_password\": \"NewPassword123\",\n            \"new_password2\": \"NewPassword123\",\n        },\n        format=\"json\",\n    )",
+        "detail": "authentication.tests.test_permissions_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_logout_without_token",
+        "kind": 2,
+        "importPath": "authentication.tests.test_permissions_api",
+        "description": "authentication.tests.test_permissions_api",
+        "peekOfCode": "def test_logout_without_token(api_client):\n    response = api_client.post(\n        \"/auth/api/v1/logout/\", {\"refresh\": \"invalid\"}, format=\"json\"\n    )\n    assert response.status_code == 401",
+        "detail": "authentication.tests.test_permissions_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_register_success",
+        "kind": 2,
+        "importPath": "authentication.tests.test_register_api",
+        "description": "authentication.tests.test_register_api",
+        "peekOfCode": "def test_register_success(api_client, mocker):\n    mocker.patch(\"authentication.api.v1.views.register.RegisterService.execute\")\n    response = api_client.post(\n        \"/auth/api/v1/register/\",\n        {\n            \"email\": \"new@example.com\",\n            \"password\": \"StrongPass123\",\n            \"password1\": \"StrongPass123\",\n        },\n    )",
+        "detail": "authentication.tests.test_register_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_register_password_mismatch",
+        "kind": 2,
+        "importPath": "authentication.tests.test_register_api",
+        "description": "authentication.tests.test_register_api",
+        "peekOfCode": "def test_register_password_mismatch(api_client):\n    response = api_client.post(\n        \"/auth/api/v1/register/\",\n        {\n            \"email\": \"new@example.com\",\n            \"password\": \"StrongPass123\",\n            \"password1\": \"WrongPass123\",\n        },\n    )\n    assert response.status_code == 400",
+        "detail": "authentication.tests.test_register_api",
+        "documentation": {}
+    },
+    {
+        "label": "TestResendVerificationAPI",
+        "kind": 6,
+        "importPath": "authentication.tests.test_resend_verification_api",
+        "description": "authentication.tests.test_resend_verification_api",
+        "peekOfCode": "class TestResendVerificationAPI:\n    def test_resend_verification_success(self, api_client, unverified_user, mocker):\n        mocker.patch(\n            \"authentication.services.verify_email.EmailService.send_verification_email\"\n        )\n        response = api_client.post(\n            \"/auth/api/v1/resend-verification/\",\n            {\"email\": unverified_user.email},\n            format=\"json\",\n        )",
+        "detail": "authentication.tests.test_resend_verification_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_verify_email",
+        "kind": 2,
+        "importPath": "authentication.tests.test_verify_email_api",
+        "description": "authentication.tests.test_verify_email_api",
+        "peekOfCode": "def test_verify_email(api_client, mocker):\n    mocker.patch(\n        \"authentication.api.v1.views.verify_email.EmailVerificationService.verify\"\n    )\n    response = api_client.get(\n        \"/auth/api/v1/verify-email/123e4567-e89b-12d3-a456-426614174000/\"\n    )\n    assert response.status_code == 200\n    assert response.data[\"message\"] == \"Email verified successfully.\"",
+        "detail": "authentication.tests.test_verify_email_api",
+        "documentation": {}
+    },
+    {
+        "label": "AuthenticationConfig",
+        "kind": 6,
+        "importPath": "authentication.apps",
+        "description": "authentication.apps",
+        "peekOfCode": "class AuthenticationConfig(AppConfig):\n    name = \"authentication\"",
+        "detail": "authentication.apps",
+        "documentation": {}
+    },
+    {
+        "label": "CustomUserCreationForm",
+        "kind": 6,
+        "importPath": "authentication.forms",
+        "description": "authentication.forms",
+        "peekOfCode": "class CustomUserCreationForm(UserCreationForm):\n    class Meta:\n        model = User\n        fields = (\"email\",)\nclass CustomAuthenticationForm(AuthenticationForm):\n    username = forms.EmailField(label=\"Email\")",
+        "detail": "authentication.forms",
+        "documentation": {}
+    },
+    {
+        "label": "CustomAuthenticationForm",
+        "kind": 6,
+        "importPath": "authentication.forms",
+        "description": "authentication.forms",
+        "peekOfCode": "class CustomAuthenticationForm(AuthenticationForm):\n    username = forms.EmailField(label=\"Email\")",
+        "detail": "authentication.forms",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "authentication.forms",
+        "description": "authentication.forms",
+        "peekOfCode": "User = get_user_model()\nclass CustomUserCreationForm(UserCreationForm):\n    class Meta:\n        model = User\n        fields = (\"email\",)\nclass CustomAuthenticationForm(AuthenticationForm):\n    username = forms.EmailField(label=\"Email\")",
+        "detail": "authentication.forms",
+        "documentation": {}
+    },
+    {
+        "label": "EmailVerificationToken",
+        "kind": 6,
+        "importPath": "authentication.models",
+        "description": "authentication.models",
+        "peekOfCode": "class EmailVerificationToken(models.Model):\n    user = models.ForeignKey(\n        settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name=\"email_tokens\"\n    )\n    token = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)\n    created_at = models.DateTimeField(auto_now_add=True)\n    expires_at = models.DateTimeField()\nclass PasswordResetToken(models.Model):\n    user = models.ForeignKey(\n        settings.AUTH_USER_MODEL,",
+        "detail": "authentication.models",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordResetToken",
+        "kind": 6,
+        "importPath": "authentication.models",
+        "description": "authentication.models",
+        "peekOfCode": "class PasswordResetToken(models.Model):\n    user = models.ForeignKey(\n        settings.AUTH_USER_MODEL,\n        on_delete=models.CASCADE,\n        related_name=\"password_reset_tokens\",\n    )\n    token = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)\n    created_at = models.DateTimeField(auto_now_add=True)\n    expires_at = models.DateTimeField()\n    def __str__(self):",
+        "detail": "authentication.models",
+        "documentation": {}
+    },
+    {
+        "label": "app_name",
+        "kind": 5,
+        "importPath": "authentication.urls",
+        "description": "authentication.urls",
+        "peekOfCode": "app_name = \"authentication\"\nurlpatterns = [\n    path(\"login/\", LoginUser.as_view(), name=\"login\"),\n    path(\"signup/\", SignupUser.as_view(), name=\"signup\"),\n    path(\"logout/\", LogoutUser.as_view(), name=\"logout\"),\n]",
+        "detail": "authentication.urls",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "authentication.urls",
+        "description": "authentication.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"login/\", LoginUser.as_view(), name=\"login\"),\n    path(\"signup/\", SignupUser.as_view(), name=\"signup\"),\n    path(\"logout/\", LogoutUser.as_view(), name=\"logout\"),\n]",
+        "detail": "authentication.urls",
+        "documentation": {}
+    },
+    {
+        "label": "LoginUser",
+        "kind": 6,
+        "importPath": "authentication.views",
+        "description": "authentication.views",
+        "peekOfCode": "class LoginUser(LoginView):\n    template_name = \"authentication/login.html\"\n    authentication_form = CustomAuthenticationForm\n    redirect_authenticated_user = True\n    def get_success_url(self):\n        return reverse_lazy(\"todo:todo_list\")\nclass LogoutUser(LogoutView):\n    next_page = reverse_lazy(\"authentication:login\")\nclass SignupUser(CreateView):\n    model = get_user_model()",
+        "detail": "authentication.views",
+        "documentation": {}
+    },
+    {
+        "label": "LogoutUser",
+        "kind": 6,
+        "importPath": "authentication.views",
+        "description": "authentication.views",
+        "peekOfCode": "class LogoutUser(LogoutView):\n    next_page = reverse_lazy(\"authentication:login\")\nclass SignupUser(CreateView):\n    model = get_user_model()\n    form_class = CustomUserCreationForm\n    template_name = \"authentication/signup.html\"\n    success_url = reverse_lazy(\"authentication:login\")",
+        "detail": "authentication.views",
+        "documentation": {}
+    },
+    {
+        "label": "SignupUser",
+        "kind": 6,
+        "importPath": "authentication.views",
+        "description": "authentication.views",
+        "peekOfCode": "class SignupUser(CreateView):\n    model = get_user_model()\n    form_class = CustomUserCreationForm\n    template_name = \"authentication/signup.html\"\n    success_url = reverse_lazy(\"authentication:login\")",
+        "detail": "authentication.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "core.asgi",
+        "description": "core.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"unsafe-development-key\")\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\nLOGIN_URL = \"authentication:login\"\n# Application definition",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "SECRET_KEY = os.getenv(\"SECRET_KEY\", \"unsafe-development-key\")\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\nLOGIN_URL = \"authentication:login\"\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\nLOGIN_URL = \"authentication:login\"\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "ALLOWED_HOSTS = []\nLOGIN_URL = \"authentication:login\"\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"django.contrib.staticfiles\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "LOGIN_URL = \"authentication:login\"\n# Application definition\nINSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"django.contrib.staticfiles\",\n    # Third party",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    \"django.contrib.admin\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"django.contrib.staticfiles\",\n    # Third party\n    \"rest_framework\",\n    \"drf_spectacular\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    \"django.middleware.security.SecurityMiddleware\",\n    \"django.contrib.sessions.middleware.SessionMiddleware\",\n    \"django.middleware.common.CommonMiddleware\",\n    \"django.middleware.csrf.CsrfViewMiddleware\",\n    \"django.contrib.auth.middleware.AuthenticationMiddleware\",\n    \"django.contrib.messages.middleware.MessageMiddleware\",\n    \"django.middleware.clickjacking.XFrameOptionsMiddleware\",\n]\nROOT_URLCONF = \"core.urls\"",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "ROOT_URLCONF = \"core.urls\"\nTEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [BASE_DIR / \"templates\"],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [BASE_DIR / \"templates\"],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",\n                \"django.contrib.messages.context_processors.messages\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "WSGI_APPLICATION = \"core.wsgi.application\"\n# Database\n# https://docs.djangoproject.com/en/6.0/ref/settings/#databases\nDATABASES = {\n    \"default\": {\n        \"ENGINE\": \"django.db.backends.postgresql\",\n        \"NAME\": os.getenv(\"DB_NAME\"),\n        \"USER\": os.getenv(\"DB_USER\"),\n        \"PASSWORD\": os.getenv(\"DB_PASSWORD\"),\n        \"HOST\": os.getenv(\"DB_HOST\"),",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "DATABASES = {\n    \"default\": {\n        \"ENGINE\": \"django.db.backends.postgresql\",\n        \"NAME\": os.getenv(\"DB_NAME\"),\n        \"USER\": os.getenv(\"DB_USER\"),\n        \"PASSWORD\": os.getenv(\"DB_PASSWORD\"),\n        \"HOST\": os.getenv(\"DB_HOST\"),\n        \"PORT\": os.getenv(\"DB_PORT\"),\n    }\n}",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.UserAttributeSimilarityValidator\",\n    },\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.MinimumLengthValidator\",\n    },\n    {\n        \"NAME\": \"django.contrib.auth.password_validation.CommonPasswordValidator\",\n    },",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "LANGUAGE_CODE = \"en-us\"\nTIME_ZONE = \"UTC\"\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = \"static/\"\nSTATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "TIME_ZONE = \"UTC\"\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = \"static/\"\nSTATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]\nSTATIC_ROOT = BASE_DIR / \"staticfiles\"",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = \"static/\"\nSTATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]\nSTATIC_ROOT = BASE_DIR / \"staticfiles\"\nMEDIA_URL = \"/media/\"",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = \"static/\"\nSTATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]\nSTATIC_ROOT = BASE_DIR / \"staticfiles\"\nMEDIA_URL = \"/media/\"\nMEDIA_ROOT = BASE_DIR / \"media\"",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "STATIC_URL = \"static/\"\nSTATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]\nSTATIC_ROOT = BASE_DIR / \"staticfiles\"\nMEDIA_URL = \"/media/\"\nMEDIA_ROOT = BASE_DIR / \"media\"\n# login\nLOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATICFILES_DIRS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "STATICFILES_DIRS = [\n    BASE_DIR / \"static\",\n]\nSTATIC_ROOT = BASE_DIR / \"staticfiles\"\nMEDIA_URL = \"/media/\"\nMEDIA_ROOT = BASE_DIR / \"media\"\n# login\nLOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_ROOT",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "STATIC_ROOT = BASE_DIR / \"staticfiles\"\nMEDIA_URL = \"/media/\"\nMEDIA_ROOT = BASE_DIR / \"media\"\n# login\nLOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [\n        \"django_filters.rest_framework.DjangoFilterBackend\",  # فیلتر بر اساس فیلدها\n        \"rest_framework.filters.SearchFilter\",  # سرچ\n        \"rest_framework.filters.OrderingFilter\",  # مرتب‌سازی",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MEDIA_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "MEDIA_URL = \"/media/\"\nMEDIA_ROOT = BASE_DIR / \"media\"\n# login\nLOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [\n        \"django_filters.rest_framework.DjangoFilterBackend\",  # فیلتر بر اساس فیلدها\n        \"rest_framework.filters.SearchFilter\",  # سرچ\n        \"rest_framework.filters.OrderingFilter\",  # مرتب‌سازی\n    ],",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MEDIA_ROOT",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "MEDIA_ROOT = BASE_DIR / \"media\"\n# login\nLOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [\n        \"django_filters.rest_framework.DjangoFilterBackend\",  # فیلتر بر اساس فیلدها\n        \"rest_framework.filters.SearchFilter\",  # سرچ\n        \"rest_framework.filters.OrderingFilter\",  # مرتب‌سازی\n    ],\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_REDIRECT_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "LOGIN_REDIRECT_URL = \"/todo/\"\nREST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [\n        \"django_filters.rest_framework.DjangoFilterBackend\",  # فیلتر بر اساس فیلدها\n        \"rest_framework.filters.SearchFilter\",  # سرچ\n        \"rest_framework.filters.OrderingFilter\",  # مرتب‌سازی\n    ],\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",\n    ),",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    \"DEFAULT_FILTER_BACKENDS\": [\n        \"django_filters.rest_framework.DjangoFilterBackend\",  # فیلتر بر اساس فیلدها\n        \"rest_framework.filters.SearchFilter\",  # سرچ\n        \"rest_framework.filters.OrderingFilter\",  # مرتب‌سازی\n    ],\n    \"DEFAULT_AUTHENTICATION_CLASSES\": (\n        \"rest_framework_simplejwt.authentication.JWTAuthentication\",\n    ),\n    \"DEFAULT_SCHEMA_CLASS\": \"drf_spectacular.openapi.AutoSchema\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SIMPLE_JWT",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "SIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=15),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=7),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n}\nAUTH_USER_MODEL = \"accounts.User\"\n# Email settings\nEMAIL_BACKEND = \"django.core.mail.backends.smtp.EmailBackend\"\nEMAIL_HOST = os.getenv(\"EMAIL_HOST\")",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_USER_MODEL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "AUTH_USER_MODEL = \"accounts.User\"\n# Email settings\nEMAIL_BACKEND = \"django.core.mail.backends.smtp.EmailBackend\"\nEMAIL_HOST = os.getenv(\"EMAIL_HOST\")\nEMAIL_PORT = int(os.getenv(\"EMAIL_PORT\"))\nEMAIL_USE_TLS = False\nDEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "EMAIL_BACKEND",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "EMAIL_BACKEND = \"django.core.mail.backends.smtp.EmailBackend\"\nEMAIL_HOST = os.getenv(\"EMAIL_HOST\")\nEMAIL_PORT = int(os.getenv(\"EMAIL_PORT\"))\nEMAIL_USE_TLS = False\nDEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "EMAIL_HOST",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "EMAIL_HOST = os.getenv(\"EMAIL_HOST\")\nEMAIL_PORT = int(os.getenv(\"EMAIL_PORT\"))\nEMAIL_USE_TLS = False\nDEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "EMAIL_PORT",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "EMAIL_PORT = int(os.getenv(\"EMAIL_PORT\"))\nEMAIL_USE_TLS = False\nDEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "EMAIL_USE_TLS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "EMAIL_USE_TLS = False\nDEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {\n        \"securitySchemes\": {",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_FROM_EMAIL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "DEFAULT_FROM_EMAIL = \"noreply@example.com\"\nFRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {\n        \"securitySchemes\": {\n            \"BearerAuth\": {",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "FRONTEND_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "FRONTEND_URL = \"http://localhost:3000\"\nBACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {\n        \"securitySchemes\": {\n            \"BearerAuth\": {\n                \"type\": \"http\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "BACKEND_URL",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "BACKEND_URL = \"http://localhost:8000\"\nSPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {\n        \"securitySchemes\": {\n            \"BearerAuth\": {\n                \"type\": \"http\",\n                \"scheme\": \"bearer\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SPECTACULAR_SETTINGS",
+        "kind": 5,
+        "importPath": "core.settings",
+        "description": "core.settings",
+        "peekOfCode": "SPECTACULAR_SETTINGS = {\n    \"TITLE\": \"API-docs\",\n    \"VERSION\": \"1.0.0\",\n    \"COMPONENT_SPLIT_REQUEST\": True,\n    \"APPEND_COMPONENTS\": {\n        \"securitySchemes\": {\n            \"BearerAuth\": {\n                \"type\": \"http\",\n                \"scheme\": \"bearer\",\n                \"bearerFormat\": \"JWT\",",
+        "detail": "core.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "core.urls",
+        "description": "core.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"admin/\", admin.site.urls),\n    path(\"todo/\", include(\"todo.urls\")),\n    path(\"auth/\", include(\"authentication.urls\")),\n    path(\"auth/api/v1/\", include(\"authentication.api.v1.urls\")),\n    path(\"schema/api/v1/\", SpectacularAPIView.as_view(), name=\"schema\"),\n    path(\n        \"swagger/\", SpectacularSwaggerView.as_view(url_name=\"schema\"), name=\"swagger-ui\"\n    ),\n    path(\"redoc/\", SpectacularRedocView.as_view(url_name=\"schema\"), name=\"redoc\"),",
+        "detail": "core.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "core.wsgi",
+        "description": "core.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "MessageSerializer",
+        "kind": 6,
+        "importPath": "emails.api.v1.serializers",
+        "description": "emails.api.v1.serializers",
+        "peekOfCode": "class MessageSerializer(serializers.Serializer):\n    message = serializers.CharField()",
+        "detail": "emails.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "EmailsConfig",
+        "kind": 6,
+        "importPath": "emails.apps",
+        "description": "emails.apps",
+        "peekOfCode": "class EmailsConfig(AppConfig):\n    name = \"emails\"",
+        "detail": "emails.apps",
+        "documentation": {}
+    },
+    {
+        "label": "EmailService",
+        "kind": 6,
+        "importPath": "emails.services",
+        "description": "emails.services",
+        "peekOfCode": "class EmailService:\n    @classmethod\n    def _send_templated_email(\n        cls, subject: str, template_name: str, context: dict, recipient_list: list[str]\n    ):\n        html_message = render_to_string(template_name, context)\n        plain_message = strip_tags(html_message)\n        email = EmailMultiAlternatives(\n            subject=subject,\n            body=plain_message,",
+        "detail": "emails.services",
+        "documentation": {}
+    },
+    {
+        "label": "TodoPagination",
+        "kind": 6,
+        "importPath": "todo.api.v1.paginations",
+        "description": "todo.api.v1.paginations",
+        "peekOfCode": "class TodoPagination(PageNumberPagination):\n    page_size = 12\n    page_size_query_param = \"limit\"\n    page_query_param = \"page\"\n    max_page_size = 100\n    def get_paginated_response(self, data):\n        return Response(\n            {\n                \"pagination\": {\n                    \"total\": self.page.paginator.count,",
+        "detail": "todo.api.v1.paginations",
+        "documentation": {}
+    },
+    {
+        "label": "IsOwnerOrReadOnly",
+        "kind": 6,
+        "importPath": "todo.api.v1.permissions",
+        "description": "todo.api.v1.permissions",
+        "peekOfCode": "class IsOwnerOrReadOnly(permissions.BasePermission):\n    def has_object_permission(self, request, view, obj):\n        if request.method in permissions.SAFE_METHODS:\n            return True\n        return obj.user == request.user",
+        "detail": "todo.api.v1.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "TodoSerializer",
+        "kind": 6,
+        "importPath": "todo.api.v1.serializers",
+        "description": "todo.api.v1.serializers",
+        "peekOfCode": "class TodoSerializer(serializers.ModelSerializer):\n    single = serializers.SerializerMethodField()\n    class Meta:\n        model = Todo\n        fields = [\n            \"id\",\n            \"user\",\n            \"title\",\n            \"description\",\n            \"completed\",",
+        "detail": "todo.api.v1.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "app_name",
+        "kind": 5,
+        "importPath": "todo.api.v1.urls",
+        "description": "todo.api.v1.urls",
+        "peekOfCode": "app_name = \"api-v1\"\nrouter = DefaultRouter()\nrouter.register(r\"todo\", views.TodoModelViewSet, basename=\"Todo\")\nurlpatterns = []\nurlpatterns += router.urls",
+        "detail": "todo.api.v1.urls",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "todo.api.v1.urls",
+        "description": "todo.api.v1.urls",
+        "peekOfCode": "router = DefaultRouter()\nrouter.register(r\"todo\", views.TodoModelViewSet, basename=\"Todo\")\nurlpatterns = []\nurlpatterns += router.urls",
+        "detail": "todo.api.v1.urls",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "todo.api.v1.urls",
+        "description": "todo.api.v1.urls",
+        "peekOfCode": "urlpatterns = []\nurlpatterns += router.urls",
+        "detail": "todo.api.v1.urls",
+        "documentation": {}
+    },
+    {
+        "label": "TodoModelViewSet",
+        "kind": 6,
+        "importPath": "todo.api.v1.views",
+        "description": "todo.api.v1.views",
+        "peekOfCode": "class TodoModelViewSet(viewsets.ModelViewSet):\n    queryset = Todo.objects.all()\n    serializer_class = TodoSerializer\n    permission_classes = [IsAuthenticated]\n    filter_backends = [\n        DjangoFilterBackend,\n        SearchFilter,\n        OrderingFilter,\n    ]\n    filterset_fields = [\"completed\"]",
+        "detail": "todo.api.v1.views",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "todo.migrations.0001_initial",
+        "description": "todo.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = []\n    operations = [\n        migrations.CreateModel(\n            name=\"Todo\",\n            fields=[\n                (\n                    \"id\",\n                    models.BigAutoField(",
+        "detail": "todo.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "todo.migrations.0002_todo_user",
+        "description": "todo.migrations.0002_todo_user",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"todo\", \"0001_initial\"),\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name=\"todo\",\n            name=\"user\",\n            field=models.ForeignKey(",
+        "detail": "todo.migrations.0002_todo_user",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "todo.migrations.0003_alter_todo_user",
+        "description": "todo.migrations.0003_alter_todo_user",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"todo\", \"0002_todo_user\"),\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name=\"todo\",\n            name=\"user\",\n            field=models.ForeignKey(",
+        "detail": "todo.migrations.0003_alter_todo_user",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "todo.migrations.0004_alter_todo_description",
+        "description": "todo.migrations.0004_alter_todo_description",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"todo\", \"0003_alter_todo_user\"),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name=\"todo\",\n            name=\"description\",\n            field=models.TextField(null=True),\n        ),",
+        "detail": "todo.migrations.0004_alter_todo_description",
+        "documentation": {}
+    },
+    {
+        "label": "user",
+        "kind": 2,
+        "importPath": "todo.tests.conftest",
+        "description": "todo.tests.conftest",
+        "peekOfCode": "def user(db):\n    return User.objects.create_user(email=\"test@test.com\", password=\"12345678\")\n@pytest.fixture\ndef api_client(user):\n    refresh = RefreshToken.for_user(user)\n    client = APIClient()\n    client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return client\n@pytest.fixture\ndef todo(user):",
+        "detail": "todo.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "api_client",
+        "kind": 2,
+        "importPath": "todo.tests.conftest",
+        "description": "todo.tests.conftest",
+        "peekOfCode": "def api_client(user):\n    refresh = RefreshToken.for_user(user)\n    client = APIClient()\n    client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return client\n@pytest.fixture\ndef todo(user):\n    return Todo.objects.create(\n        user=user, title=\"Test todo\", description=\"This is a test todo.\"\n    )",
+        "detail": "todo.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "todo",
+        "kind": 2,
+        "importPath": "todo.tests.conftest",
+        "description": "todo.tests.conftest",
+        "peekOfCode": "def todo(user):\n    return Todo.objects.create(\n        user=user, title=\"Test todo\", description=\"This is a test todo.\"\n    )",
+        "detail": "todo.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 5,
+        "importPath": "todo.tests.conftest",
+        "description": "todo.tests.conftest",
+        "peekOfCode": "User = get_user_model()\n@pytest.fixture\ndef user(db):\n    return User.objects.create_user(email=\"test@test.com\", password=\"12345678\")\n@pytest.fixture\ndef api_client(user):\n    refresh = RefreshToken.for_user(user)\n    client = APIClient()\n    client.credentials(HTTP_AUTHORIZATION=f\"Bearer {refresh.access_token}\")\n    return client",
+        "detail": "todo.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "test_post_todo",
+        "kind": 2,
+        "importPath": "todo.tests.test_create_todo_api",
+        "description": "todo.tests.test_create_todo_api",
+        "peekOfCode": "def test_post_todo(api_client, user):\n    data = {\"title\": \"Test todo\", \"description\": \"This is a test todo.\"}\n    response = api_client.post(\"/todo/api/v1/todo/\", data, format=\"json\")\n    assert response.status_code == 201\n    assert Todo.objects.filter(title=\"Test todo\").exists()\n    todo = Todo.objects.first()\n    assert todo.user == user",
+        "detail": "todo.tests.test_create_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_delete_todo",
+        "kind": 2,
+        "importPath": "todo.tests.test_delete_todo_api",
+        "description": "todo.tests.test_delete_todo_api",
+        "peekOfCode": "def test_delete_todo(api_client, todo):\n    response = api_client.delete(f\"/todo/api/v1/todo/{todo.id}/\")\n    assert response.status_code == 204\n    assert not Todo.objects.filter(id=todo.id).exists()",
+        "detail": "todo.tests.test_delete_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_get_todo_detail",
+        "kind": 2,
+        "importPath": "todo.tests.test_get_todo_api",
+        "description": "todo.tests.test_get_todo_api",
+        "peekOfCode": "def test_get_todo_detail(api_client, todo):\n    response = api_client.get(f\"/todo/api/v1/todo/{todo.id}/\")\n    assert response.status_code == 200\n    assert response.data[\"title\"] == todo.title\n    assert response.data[\"description\"] == todo.description\n@pytest.mark.django_db\ndef test_get_todo_list(api_client, todo):\n    response = api_client.get(\"/todo/api/v1/todo/\")\n    assert response.status_code == 200\n    assert len(response.data) == 1",
+        "detail": "todo.tests.test_get_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_get_todo_list",
+        "kind": 2,
+        "importPath": "todo.tests.test_get_todo_api",
+        "description": "todo.tests.test_get_todo_api",
+        "peekOfCode": "def test_get_todo_list(api_client, todo):\n    response = api_client.get(\"/todo/api/v1/todo/\")\n    assert response.status_code == 200\n    assert len(response.data) == 1",
+        "detail": "todo.tests.test_get_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_put_todo",
+        "kind": 2,
+        "importPath": "todo.tests.test_update_todo_api",
+        "description": "todo.tests.test_update_todo_api",
+        "peekOfCode": "def test_put_todo(api_client, todo):\n    data = {\n        \"title\": \"Updated Todo\",\n        \"description\": \"Updated description\",\n        \"completed\": True,\n    }\n    response = api_client.put(f\"/todo/api/v1/todo/{todo.id}/\", data, format=\"json\")\n    assert response.status_code == 200\n    todo.refresh_from_db()\n    assert todo.title == \"Updated Todo\"",
+        "detail": "todo.tests.test_update_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "test_patch_todo",
+        "kind": 2,
+        "importPath": "todo.tests.test_update_todo_api",
+        "description": "todo.tests.test_update_todo_api",
+        "peekOfCode": "def test_patch_todo(api_client, todo):\n    data = {\"title\": \"Patched Todo\"}\n    response = api_client.patch(f\"/todo/api/v1/todo/{todo.id}/\", data, format=\"json\")\n    assert response.status_code == 200\n    todo.refresh_from_db()\n    assert todo.title == \"Patched Todo\"\n    assert todo.description == \"This is a test todo.\"\n    assert todo.completed is False",
+        "detail": "todo.tests.test_update_todo_api",
+        "documentation": {}
+    },
+    {
+        "label": "TodoAdmin",
+        "kind": 6,
+        "importPath": "todo.admin",
+        "description": "todo.admin",
+        "peekOfCode": "class TodoAdmin(admin.ModelAdmin):\n    list_display = (\"title\", \"description\", \"completed\", \"created_at\", \"updated_at\")\n    list_filter = (\"completed\", \"created_at\", \"updated_at\")\n    search_fields = (\"title\", \"description\")",
+        "detail": "todo.admin",
+        "documentation": {}
+    },
+    {
+        "label": "TodoConfig",
+        "kind": 6,
+        "importPath": "todo.apps",
+        "description": "todo.apps",
+        "peekOfCode": "class TodoConfig(AppConfig):\n    name = \"todo\"",
+        "detail": "todo.apps",
+        "documentation": {}
+    },
+    {
+        "label": "Todo",
+        "kind": 6,
+        "importPath": "todo.models",
+        "description": "todo.models",
+        "peekOfCode": "class Todo(models.Model):\n    user = models.ForeignKey(User, on_delete=models.CASCADE, null=False)\n    title = models.CharField(max_length=200)\n    description = models.TextField(null=True)\n    completed = models.BooleanField(default=False)\n    created_at = models.DateTimeField(auto_now_add=True)\n    updated_at = models.DateTimeField(auto_now=True)\n    def __str__(self):\n        return self.title",
+        "detail": "todo.models",
+        "documentation": {}
+    },
+    {
+        "label": "app_name",
+        "kind": 5,
+        "importPath": "todo.urls",
+        "description": "todo.urls",
+        "peekOfCode": "app_name = \"todo\"\nurlpatterns = [\n    path(\"admin/\", admin.site.urls),\n    path(\"\", TodoListView.as_view(), name=\"todo_list\"),\n    path(\"<int:pk>/\", TodoDetailView.as_view(), name=\"todo_detail\"),\n    path(\"<int:pk>/edit/\", TodoUpdateView.as_view(), name=\"todo_edit\"),\n    path(\"<int:pk>/delete/\", TodoDeleteView.as_view(), name=\"todo_delete\"),\n    path(\"todos/<int:pk>/toggle/\", TodoToggleDoneView.as_view(), name=\"todo_toggle\"),\n    path(\"api/v1/\", include(\"todo.api.v1.urls\")),\n]",
+        "detail": "todo.urls",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "todo.urls",
+        "description": "todo.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"admin/\", admin.site.urls),\n    path(\"\", TodoListView.as_view(), name=\"todo_list\"),\n    path(\"<int:pk>/\", TodoDetailView.as_view(), name=\"todo_detail\"),\n    path(\"<int:pk>/edit/\", TodoUpdateView.as_view(), name=\"todo_edit\"),\n    path(\"<int:pk>/delete/\", TodoDeleteView.as_view(), name=\"todo_delete\"),\n    path(\"todos/<int:pk>/toggle/\", TodoToggleDoneView.as_view(), name=\"todo_toggle\"),\n    path(\"api/v1/\", include(\"todo.api.v1.urls\")),\n]",
+        "detail": "todo.urls",
+        "documentation": {}
+    },
+    {
+        "label": "TodoListView",
+        "kind": 6,
+        "importPath": "todo.views",
+        "description": "todo.views",
+        "peekOfCode": "class TodoListView(LoginRequiredMixin, ListView):\n    model = Todo\n    template_name = \"todo/todo_list.html\"\n    context_object_name = \"todos\"\n    paginate_by = 8\n    def get_queryset(self):\n        qs = Todo.objects.filter(user=self.request.user)\n        status = self.request.GET.get(\"status\")\n        if status == \"completed\":\n            qs = qs.filter(completed=True)",
+        "detail": "todo.views",
+        "documentation": {}
+    },
+    {
+        "label": "TodoDetailView",
+        "kind": 6,
+        "importPath": "todo.views",
+        "description": "todo.views",
+        "peekOfCode": "class TodoDetailView(LoginRequiredMixin, DetailView):\n    model = Todo\n    template_name = \"todo/todo_detail.html\"\n    context_object_name = \"todo\"\nclass TodoUpdateView(LoginRequiredMixin, UpdateView):\n    model = Todo\n    fields = [\"title\", \"description\", \"completed\"]\n    template_name = \"todo/todo_edit.html\"\n    success_url = reverse_lazy(\"todo:todo_list\")\n    def get_queryset(self):",
+        "detail": "todo.views",
+        "documentation": {}
+    },
+    {
+        "label": "TodoUpdateView",
+        "kind": 6,
+        "importPath": "todo.views",
+        "description": "todo.views",
+        "peekOfCode": "class TodoUpdateView(LoginRequiredMixin, UpdateView):\n    model = Todo\n    fields = [\"title\", \"description\", \"completed\"]\n    template_name = \"todo/todo_edit.html\"\n    success_url = reverse_lazy(\"todo:todo_list\")\n    def get_queryset(self):\n        return Todo.objects.filter(user=self.request.user)\nclass TodoDeleteView(LoginRequiredMixin, View):\n    def post(self, request, pk):\n        todo = get_object_or_404(Todo, pk=pk, user=request.user)",
+        "detail": "todo.views",
+        "documentation": {}
+    },
+    {
+        "label": "TodoDeleteView",
+        "kind": 6,
+        "importPath": "todo.views",
+        "description": "todo.views",
+        "peekOfCode": "class TodoDeleteView(LoginRequiredMixin, View):\n    def post(self, request, pk):\n        todo = get_object_or_404(Todo, pk=pk, user=request.user)\n        todo.delete()\n        return redirect(\"todo:todo_list\")\nclass TodoToggleDoneView(LoginRequiredMixin, View):\n    def post(self, request, pk):\n        todo = get_object_or_404(Todo, pk=pk, user=request.user)\n        todo.completed = not todo.completed\n        todo.save()",
+        "detail": "todo.views",
+        "documentation": {}
+    },
+    {
+        "label": "TodoToggleDoneView",
+        "kind": 6,
+        "importPath": "todo.views",
+        "description": "todo.views",
+        "peekOfCode": "class TodoToggleDoneView(LoginRequiredMixin, View):\n    def post(self, request, pk):\n        todo = get_object_or_404(Todo, pk=pk, user=request.user)\n        todo.completed = not todo.completed\n        todo.save()\n        return redirect(\"todo:todo_list\")",
+        "detail": "todo.views",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault(\"DJANGO_SETTINGS_MODULE\", \"core.settings\")\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]

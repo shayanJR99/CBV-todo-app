@@ -7,8 +7,7 @@ class EmailVerificationService:
     @staticmethod
     def create_token(user):
         token = EmailVerificationToken.objects.create(
-            user=user,
-            expires_at=timezone.now() + timezone.timedelta(hours=24)
+            user=user, expires_at=timezone.now() + timezone.timedelta(hours=24)
         )
         return token
 
@@ -20,10 +19,12 @@ class EmailVerificationService:
             )
         except EmailVerificationToken.DoesNotExist:
             from rest_framework.exceptions import ValidationError
+
             raise ValidationError("Invalid token")
 
         if verification.expires_at < timezone.now():
             from rest_framework.exceptions import ValidationError
+
             raise ValidationError("Token expired")
 
         user = verification.user
@@ -32,10 +33,10 @@ class EmailVerificationService:
 
         # ارسال ایمیل خوش‌آمدگویی
         EmailService.send_welcome_email(user)
-    
+
         verification.delete()
         return user
-    
+
     @staticmethod
     def resend(email: str):
         from django.contrib.auth import get_user_model
@@ -48,7 +49,9 @@ class EmailVerificationService:
             user = User.objects.get(email=email)
         except User.DoesNotExist:
             # برای امنیت، پیام یکسان می‌دیم (نمی‌گیم کاربر وجود نداره)
-            raise ValidationError("If an account with this email exists, a verification email has been sent.")
+            raise ValidationError(
+                "If an account with this email exists, a verification email has been sent."
+            )
 
         if user.is_verified:
             raise ValidationError("This email is already verified.")

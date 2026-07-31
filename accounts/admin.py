@@ -26,9 +26,8 @@ class CustomUserAdmin(UserAdmin):
                     "email",
                     "password",
                 )
-            }
+            },
         ),
-
         (
             "Permissions",
             {
@@ -40,6 +39,6 @@ class CustomUserAdmin(UserAdmin):
                     "groups",
                     "user_permissions",
                 )
-            }
+            },
         ),
     )

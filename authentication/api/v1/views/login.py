@@ -10,7 +10,11 @@ from drf_spectacular.utils import extend_schema
 
 from django.utils.decorators import method_decorator
 from django_ratelimit.decorators import ratelimit
-@method_decorator(ratelimit(key='ip', rate='10/m', method='POST', block=True), name='dispatch')
+
+
+@method_decorator(
+    ratelimit(key="ip", rate="10/m", method="POST", block=True), name="dispatch"
+)
 @extend_schema(auth=[])
 class LoginAPIView(CreateAPIView):
     serializer_class = LoginSerializer

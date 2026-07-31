@@ -1,4 +1,3 @@
-
 from django.contrib import admin
 from django.urls import path, include
 from drf_spectacular.views import (
@@ -7,12 +6,10 @@ from drf_spectacular.views import (
     SpectacularRedocView,
 )
 
-
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path('todo/', include('todo.urls')),
-    path('auth/', include('authentication.urls')),
-    
+    path("todo/", include("todo.urls")),
+    path("auth/", include("authentication.urls")),
     path("auth/api/v1/", include("authentication.api.v1.urls")),
     path("schema/api/v1/", SpectacularAPIView.as_view(), name="schema"),
     path(

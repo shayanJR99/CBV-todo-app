@@ -10,7 +10,11 @@ from emails.api.v1.serializers import MessageSerializer
 
 from django.utils.decorators import method_decorator
 from django_ratelimit.decorators import ratelimit
-@method_decorator(ratelimit(key='ip', rate='10/m', method='POST', block=True), name='dispatch')
+
+
+@method_decorator(
+    ratelimit(key="ip", rate="10/m", method="POST", block=True), name="dispatch"
+)
 class LogoutAPIView(APIView):
     permission_classes = [IsAuthenticated]
 
@@ -18,13 +22,11 @@ class LogoutAPIView(APIView):
         request={
             "application/json": {
                 "type": "object",
-                "properties": {
-                    "refresh": {"type": "string"}
-                },
-                "required": ["refresh"]
+                "properties": {"refresh": {"type": "string"}},
+                "required": ["refresh"],
             }
         },
-        responses={205: MessageSerializer}
+        responses={205: MessageSerializer},
     )
     def post(self, request):
         try:
@@ -33,15 +35,15 @@ class LogoutAPIView(APIView):
             token.blacklist()
             return Response(
                 {"message": "Successfully logged out."},
-                status=status.HTTP_205_RESET_CONTENT
+                status=status.HTTP_205_RESET_CONTENT,
             )
         except KeyError:
             return Response(
                 {"error": "Refresh token is required."},
-                status=status.HTTP_400_BAD_REQUEST
+                status=status.HTTP_400_BAD_REQUEST,
             )
         except TokenError:
             return Response(
                 {"error": "Invalid or expired token."},
-                status=status.HTTP_400_BAD_REQUEST
+                status=status.HTTP_400_BAD_REQUEST,
             )

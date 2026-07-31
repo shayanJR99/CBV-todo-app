@@ -6,7 +6,6 @@ from authentication.services.verify_email import EmailVerificationService
 
 from emails.services import EmailService
 
-
 User = get_user_model()
 
 

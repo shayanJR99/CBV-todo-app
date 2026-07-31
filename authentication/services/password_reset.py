@@ -14,26 +14,28 @@ class PasswordResetService:
     def request_reset(email: str):
         try:
             user = User.objects.get(email=email)
-            print(">>> User found:", user.email)          # ← این خط
+            print(">>> User found:", user.email)  # ← این خط
         except User.DoesNotExist:
-            print(">>> User NOT found")                   # ← این خط
+            print(">>> User NOT found")  # ← این خط
             return
 
         PasswordResetToken.objects.filter(user=user).delete()
 
         token = PasswordResetToken.objects.create(
-            user=user,
-            expires_at=timezone.now() + timezone.timedelta(hours=1)
+            user=user, expires_at=timezone.now() + timezone.timedelta(hours=1)
         )
-        print(">>> Token created:", token.token)          # ← این خط
+        print(">>> Token created:", token.token)  # ← این خط
 
         EmailService.send_password_reset_email(user, token.token)
-        print(">>> Email send function called")       
+        print(">>> Email send function called")
         # ← این خط
+
     @staticmethod
     def reset_password(token: str, new_password: str):
         try:
-            reset_token = PasswordResetToken.objects.select_related("user").get(token=token)
+            reset_token = PasswordResetToken.objects.select_related("user").get(
+                token=token
+            )
         except PasswordResetToken.DoesNotExist:
             raise ValidationError("Invalid or expired token.")
 

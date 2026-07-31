@@ -7,17 +7,12 @@ from authentication.services.register import RegisterService
 from emails.api.v1.serializers import MessageSerializer
 
 
-@extend_schema(
-    auth=[]
-)
+@extend_schema(auth=[])
 class RegisterAPIView(CreateAPIView):
 
     serializer_class = RegisterSerializer
-    @extend_schema(
-    responses={
-        201: MessageSerializer
-    }
-)
+
+    @extend_schema(responses={201: MessageSerializer})
     def create(self, request, *args, **kwargs):
 
         serializer = self.get_serializer(data=request.data)
@@ -31,8 +26,5 @@ class RegisterAPIView(CreateAPIView):
         RegisterService.execute(**data)
 
         return Response(
-            {
-                "message": "Account created successfully."
-            },
-            status=status.HTTP_201_CREATED
+            {"message": "Account created successfully."}, status=status.HTTP_201_CREATED
         )

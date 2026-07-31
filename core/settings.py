@@ -25,10 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.getenv(
-    "SECRET_KEY",
-    "unsafe-development-key"
-)
+SECRET_KEY = os.getenv("SECRET_KEY", "unsafe-development-key")
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -45,13 +42,11 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    
     # Third party
     "rest_framework",
     "drf_spectacular",
     "rest_framework_simplejwt.token_blacklist",
     "django_filters",
-
     # Local apps
     "accounts.apps.AccountsConfig",
     "authentication",
@@ -185,7 +180,6 @@ EMAIL_USE_TLS = False
 
 
 DEFAULT_FROM_EMAIL = "noreply@example.com"
-
 
 
 FRONTEND_URL = "http://localhost:3000"

@@ -10,11 +10,7 @@ def test_put_todo(api_client, todo):
         "completed": True,
     }
 
-    response = api_client.put(
-        f"/todo/api/v1/todo/{todo.id}/",
-        data,
-        format="json"
-    )
+    response = api_client.put(f"/todo/api/v1/todo/{todo.id}/", data, format="json")
 
     assert response.status_code == 200
 
@@ -25,19 +21,12 @@ def test_put_todo(api_client, todo):
     assert todo.completed is True
 
 
-
 @pytest.mark.django_db
 def test_patch_todo(api_client, todo):
 
-    data = {
-        "title": "Patched Todo"
-    }
+    data = {"title": "Patched Todo"}
 
-    response = api_client.patch(
-        f"/todo/api/v1/todo/{todo.id}/",
-        data,
-        format="json"
-    )
+    response = api_client.patch(f"/todo/api/v1/todo/{todo.id}/", data, format="json")
 
     assert response.status_code == 200
 

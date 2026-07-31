@@ -14,5 +14,7 @@ class ChangePasswordSerializer(serializers.Serializer):
 
     def validate(self, attrs):
         if attrs["new_password"] != attrs["new_password2"]:
-            raise serializers.ValidationError({"new_password": "New passwords do not match."})
+            raise serializers.ValidationError(
+                {"new_password": "New passwords do not match."}
+            )
         return attrs

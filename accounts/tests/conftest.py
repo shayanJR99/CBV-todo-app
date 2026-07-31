@@ -4,7 +4,6 @@ from django.contrib.auth import get_user_model
 from rest_framework.test import APIClient
 from rest_framework_simplejwt.tokens import RefreshToken
 
-
 User = get_user_model()
 
 
@@ -12,9 +11,7 @@ User = get_user_model()
 def user(db):
 
     return User.objects.create_user(
-        email="test@test.com",
-        password="12345678",
-        is_verified=True
+        email="test@test.com", password="12345678", is_verified=True
     )
 
 
@@ -31,8 +28,6 @@ def auth_client(user):
 
     client = APIClient()
 
-    client.credentials(
-        HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}"
-    )
+    client.credentials(HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}")
 
     return client

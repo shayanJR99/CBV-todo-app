@@ -5,9 +5,8 @@ from drf_spectacular.utils import extend_schema
 from authentication.services.verify_email import EmailVerificationService
 from emails.api.v1.serializers import MessageSerializer
 
-@extend_schema(
-    auth=[]
-)
+
+@extend_schema(auth=[])
 class VerifyEmailAPIView(GenericAPIView):
     serializer_class = None
 
@@ -16,8 +15,5 @@ class VerifyEmailAPIView(GenericAPIView):
         EmailVerificationService.verify(token)
 
         return Response(
-            {
-                "message": "Email verified successfully."
-            },
-            status=status.HTTP_200_OK
+            {"message": "Email verified successfully."}, status=status.HTTP_200_OK
         )

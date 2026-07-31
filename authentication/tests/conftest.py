@@ -3,7 +3,6 @@ from django.contrib.auth import get_user_model
 from rest_framework.test import APIClient
 from rest_framework_simplejwt.tokens import RefreshToken
 
-
 User = get_user_model()
 
 
@@ -15,18 +14,14 @@ def api_client():
 @pytest.fixture
 def user(db):
     return User.objects.create_user(
-        email="test@example.com",
-        password="StrongPass123",
-        is_verified=True
+        email="test@example.com", password="StrongPass123", is_verified=True
     )
 
 
 @pytest.fixture
 def unverified_user(db):
     return User.objects.create_user(
-        email="unverified@example.com",
-        password="StrongPass123",
-        is_verified=False
+        email="unverified@example.com", password="StrongPass123", is_verified=False
     )
 
 
@@ -34,9 +29,7 @@ def unverified_user(db):
 def auth_client(api_client, user):
     refresh = RefreshToken.for_user(user)
 
-    api_client.credentials(
-        HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}"
-    )
+    api_client.credentials(HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}")
 
     return api_client
 

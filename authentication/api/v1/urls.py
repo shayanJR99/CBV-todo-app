@@ -10,7 +10,6 @@ from .views import (
     LogoutAPIView,
 )
 
-
 urlpatterns = [
     path("register/", RegisterAPIView.as_view(), name="register"),
     path(

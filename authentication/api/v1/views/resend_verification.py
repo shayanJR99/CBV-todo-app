@@ -3,7 +3,9 @@ from rest_framework.response import Response
 from rest_framework import status
 from drf_spectacular.utils import extend_schema
 
-from authentication.api.v1.serializers.resend_verification import ResendVerificationSerializer
+from authentication.api.v1.serializers.resend_verification import (
+    ResendVerificationSerializer,
+)
 from authentication.services.verify_email import EmailVerificationService
 from emails.api.v1.serializers import MessageSerializer
 
@@ -12,8 +14,7 @@ from emails.api.v1.serializers import MessageSerializer
 class ResendVerificationAPIView(APIView):
 
     @extend_schema(
-        request=ResendVerificationSerializer,
-        responses={200: MessageSerializer}
+        request=ResendVerificationSerializer, responses={200: MessageSerializer}
     )
     def post(self, request):
         serializer = ResendVerificationSerializer(data=request.data)
@@ -25,5 +26,5 @@ class ResendVerificationAPIView(APIView):
             {
                 "message": "If an account with this email exists, a verification email has been sent."
             },
-            status=status.HTTP_200_OK
+            status=status.HTTP_200_OK,
         )

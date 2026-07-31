@@ -6,16 +6,12 @@ from rest_framework_simplejwt.tokens import RefreshToken
 
 from todo.models import Todo
 
-
 User = get_user_model()
 
 
 @pytest.fixture
 def user(db):
-    return User.objects.create_user(
-        email="test@test.com",
-        password="12345678"
-    )
+    return User.objects.create_user(email="test@test.com", password="12345678")
 
 
 @pytest.fixture
@@ -25,9 +21,7 @@ def api_client(user):
 
     client = APIClient()
 
-    client.credentials(
-        HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}"
-    )
+    client.credentials(HTTP_AUTHORIZATION=f"Bearer {refresh.access_token}")
 
     return client
 
@@ -36,7 +30,5 @@ def api_client(user):
 def todo(user):
 
     return Todo.objects.create(
-        user=user,
-        title="Test todo",
-        description="This is a test todo."
+        user=user, title="Test todo", description="This is a test todo."
     )
