@@ -1,0 +1,18 @@
+[flake8]
+max-line-length = 88
+
+exclude =
+    .git,
+    __pycache__,
+    */migrations/*,
+    htmlcov,
+    staticfiles,
+    .venv,
+    venv,
+
+ignore =
+    E203,
+    W503,
+    F401,
+    F403,
+    F405
