@@ -1,0 +1,81 @@
+name: Django CI
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+
+jobs:
+  test:
+
+    runs-on: ubuntu-latest
+
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+
+      - name: Create env file
+        run: |
+          cat <<EOF > .env
+          SECRET_KEY=test
+          DEBUG=True
+
+          DB_NAME=test_db
+          DB_USER=postgres
+          DB_PASSWORD=postgres
+          DB_HOST=db
+          DB_PORT=5432
+
+          EMAIL_HOST=smtp
+          EMAIL_PORT=25
+          EMAIL_USE_TLS=False
+          EOF
+
+
+      - name: Build containers
+        run: |
+          docker compose build
+
+
+      - name: Start services
+        run: |
+          docker compose up -d
+
+
+      - name: Wait for database
+        run: |
+          sleep 15
+
+
+      - name: Run migrations
+        run: |
+          docker compose exec -T backend-todo python manage.py migrate
+
+
+      - name: Run Black
+        run: |
+          docker compose exec -T backend-todo black . --check
+
+
+      - name: Run Flake8
+        run: |
+          docker compose exec -T backend-todo flake8 .
+
+
+      - name: Run Tests
+        run: |
+          docker compose exec -T backend-todo pytest .
+
+
+      - name: Shutdown
+        if: always()
+        run: |
+          docker compose down
