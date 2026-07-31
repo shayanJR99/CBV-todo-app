@@ -59,20 +59,21 @@ jobs:
         run: |
           docker compose exec -T backend-todo python manage.py migrate
 
+      - name: Run Tests
+        run: |
+          docker compose exec -T backend-todo pytest .
+
+      - name: Run Flake8
+        run: |
+          docker compose exec -T backend-todo flake8 .
 
       - name: Run Black
         run: |
           docker compose exec -T backend-todo black . --check
 
 
-      - name: Run Flake8
-        run: |
-          docker compose exec -T backend-todo flake8 .
 
 
-      - name: Run Tests
-        run: |
-          docker compose exec -T backend-todo pytest .
 
 
       - name: Shutdown
